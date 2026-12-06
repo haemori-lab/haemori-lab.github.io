@@ -468,3 +468,8 @@ footer.site-footer a{color:#ffd93d;}
   .cmp-table td{display:flex; justify-content:space-between; gap:12px; border:none; border-bottom:1px solid #f2f2f2;}
   .cmp-table td::before{content:attr(data-l); font-weight:800; color:var(--muted);}
 }
+
+/* 広告（AdSense）：本文と見分けがつくよう枠とラベルを付ける。広告が入らないときは枠ごと隠す */
+.ad-box{max-width:720px;margin:32px auto 8px;padding:10px 16px 14px;border-top:1px solid #e5e5e5;}
+.ad-label{font-size:11px;color:#999;margin:0 0 6px;text-align:center;letter-spacing:.1em;}
+.ad-box:has(ins.adsbygoogle[data-ad-status="unfilled"]){display:none;}
