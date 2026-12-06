@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>デュタステリドは効く？フィナステリドとの違いと悪夢の副作用を検証 | はえもり研究室</title>
+<meta name="description" content="1型・2型両方の5αリダクターゼを阻害するデュタステリドの効果と、悪夢という独自の副作用のメカニズムを研究論文ベースで解説。世界的な承認状況の違いもまとめました。">
+<meta property="og:title" content="デュタステリドは効く？フィナステリドとの違いと悪夢の副作用を検証">
+<meta property="og:description" content="1型・2型両方の5αリダクターゼを阻害するデュタステリドの効果と、悪夢という独自の副作用のメカニズムを研究論文ベースで解説。世界的な承認状況の違いもまとめました。">
+<meta property="og:type" content="article">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;600;700;800&family=Zen+Kaku+Gothic+New:wght@400;500;700&family=Roboto+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#101f38;--ink-soft:#3a4b66;--paper:#f4f6fa;--card:#fff;--line:#dde3ee;--muted:#6b7890;
+    --s-x:#c0392b;--s-warn:#e08a2b;--s-tri:#c9a227;--s-o:#4ca36b;--s-oo:#1e7a46;
+    --verdict:#1e7a46;
+    --serif:"Shippori Mincho",serif;--sans:"Zen Kaku Gothic New",sans-serif;--mono:"Roboto Mono",monospace;
+  }
+  *{box-sizing:border-box;}
+  html{-webkit-text-size-adjust:100%;}
+  body{margin:0;font-family:var(--sans);color:var(--ink);background:var(--paper);line-height:1.85;font-size:16px;-webkit-font-smoothing:antialiased;}
+  .wrap{max-width:720px;margin:0 auto;padding:0 20px;}
+  .topbar{background:var(--ink);color:#fff;}
+  .topbar .wrap{display:flex;align-items:center;justify-content:space-between;height:52px;}
+  .brand{font-family:var(--serif);font-weight:700;font-size:16px;letter-spacing:.04em;color:#fff;text-decoration:none;}
+  .brand small{font-family:var(--mono);font-weight:400;font-size:10px;letter-spacing:.18em;display:block;color:#9fb0cc;margin-top:1px;}
+  .topbar nav a{color:#c7d2e6;text-decoration:none;font-size:13px;margin-left:16px;}
+  .topbar nav a:hover{color:#fff;}
+  .hero{position:relative;background:var(--ink);color:#fff;padding:34px 0 40px;overflow:hidden;}
+  .hero::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px);background-size:26px 26px;-webkit-mask-image:linear-gradient(180deg,#000,transparent 85%);mask-image:linear-gradient(180deg,#000,transparent 85%);pointer-events:none;}
+  .hero .wrap{position:relative;}
+  .eyebrow{font-family:var(--mono);font-size:11px;letter-spacing:.22em;color:#8fa3c4;text-transform:uppercase;margin:0 0 14px;}
+  .subject{font-family:var(--serif);font-weight:800;font-size:clamp(38px,9vw,64px);line-height:1.05;margin:0;letter-spacing:.01em;}
+  .subject .latin{display:block;font-family:var(--mono);font-weight:400;font-size:13px;letter-spacing:.14em;color:#9fb0cc;margin-top:10px;}
+  .oneline{font-family:var(--serif);font-size:clamp(16px,4.4vw,19px);color:#e6ecf6;margin:20px 0 0;font-weight:500;border-left:3px solid var(--verdict);padding-left:14px;}
+  .verdict{margin:-26px auto 0;background:var(--card);border:1px solid var(--line);border-radius:14px;box-shadow:0 18px 40px -24px rgba(16,31,56,.45);padding:26px 22px 24px;position:relative;z-index:2;}
+  .verdict-head{display:flex;align-items:center;gap:16px;margin-bottom:22px;}
+  .badge{flex:none;width:74px;height:74px;border-radius:50%;display:grid;place-items:center;font-family:var(--serif);font-weight:800;font-size:40px;color:#fff;background:var(--verdict);box-shadow:0 8px 20px -8px var(--verdict);}
+  .verdict-label .tag{font-family:var(--mono);font-size:11px;letter-spacing:.16em;color:var(--muted);text-transform:uppercase;}
+  .verdict-label .word{font-family:var(--serif);font-weight:700;font-size:23px;line-height:1.3;margin-top:2px;}
+  .meter{display:flex;gap:6px;}
+  .seg{flex:1;text-align:center;padding:9px 2px 8px;border-radius:8px;background:#eef1f7;color:#aab3c6;font-family:var(--serif);font-weight:700;font-size:20px;position:relative;transform:scaleY(.9);opacity:.55;transition:transform .5s ease,opacity .5s ease;}
+  .seg .cap{display:block;font-family:var(--mono);font-weight:500;font-size:9px;letter-spacing:.08em;margin-top:3px;color:inherit;}
+  .seg.on{color:#fff;transform:scaleY(1);opacity:1;}
+  .seg.s-x.on{background:var(--s-x);}
+  .seg.s-warn.on{background:var(--s-warn);}
+  .seg.s-tri.on{background:var(--s-tri);}
+  .seg.s-o.on{background:var(--s-o);}
+  .seg.s-oo.on{background:var(--s-oo);}
+  .seg.active{outline:2px solid var(--ink);outline-offset:2px;}
+  main{padding:40px 0 10px;}
+  section{margin-bottom:38px;}
+  .sec-title{font-family:var(--serif);font-weight:700;font-size:21px;margin:0 0 16px;display:flex;align-items:baseline;gap:10px;}
+  .sec-title .no{font-family:var(--mono);font-size:12px;color:var(--verdict);letter-spacing:.1em;font-weight:500;}
+  .evidence-list{list-style:none;margin:0;padding:0;}
+  .evidence-list li{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin-bottom:12px;}
+  .evidence-list p{margin:0;}
+  .cite{display:inline-block;margin-top:8px;font-family:var(--mono);font-size:12px;color:var(--ink-soft);background:#eef1f7;border-radius:6px;padding:3px 9px;}
+  .cite.todo{background:#fff3d6;color:#8a6410;border:1px dashed #d9b24a;}
+  .bchip{display:inline-block;font-size:11.5px;font-weight:700;border-radius:999px;padding:1px 10px;margin-bottom:6px;}
+  .b-src .bchip{background:#e3f1e8;color:#1e6b3d;}
+  .b-gen .bchip{background:#e6edf8;color:#2c4f86;}
+  .b-unv .bchip{background:#eceef2;color:#6b7890;}
+  .evidence-list li.b-unv{background:#f7f8fa;color:#4a5670;}
+  .basis-sum{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:0 0 14px;font-size:12.5px;}
+  .basis-sum .bs-t{font-weight:700;width:100%;font-size:13px;}
+  .basis-sum .bs{border-radius:999px;padding:2px 10px;font-weight:500;}
+  .basis-sum .bs.b-src{background:#e3f1e8;color:#1e6b3d;}
+  .basis-sum .bs.b-gen{background:#e6edf8;color:#2c4f86;}
+  .basis-sum .bs.b-unv{background:#eceef2;color:#6b7890;}
+  .basis-sum .bs-ck{color:var(--muted);font-family:var(--mono);font-size:11.5px;}
+  .basis-sum .bs-help{color:var(--muted);font-size:11.5px;margin-left:auto;}
+  details.unverified{margin-top:6px;border:1px dashed #c6cddb;border-radius:12px;padding:10px 14px;background:#fbfbfd;}
+  details.unverified summary{cursor:pointer;font-weight:700;font-size:14px;color:#4a5670;}
+  .unv-note{font-size:12.5px;color:var(--muted);margin:8px 0 10px;}
+  .v-note{margin:16px 0 0;font-size:13px;color:#8a6410;background:#fff3d6;border-radius:8px;padding:8px 12px;}
+  .caveats{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:6px 20px;list-style:none;margin:0;}
+  .caveats li{padding:12px 0;border-bottom:1px solid var(--line);}
+  .caveats li:last-child{border-bottom:none;}
+  .video{display:flex;gap:16px;align-items:center;text-decoration:none;color:inherit;background:var(--ink);border-radius:14px;padding:16px 18px;transition:transform .2s ease;}
+  .video:hover{transform:translateY(-2px);}
+  .video .thumb{flex:none;width:96px;height:64px;border-radius:8px;background:linear-gradient(135deg,#1d3355,#0c1830);display:grid;place-items:center;}
+  .play{width:34px;height:34px;border-radius:50%;background:#fff;display:grid;place-items:center;}
+  .play::after{content:"";border-left:11px solid var(--ink);border-top:7px solid transparent;border-bottom:7px solid transparent;margin-left:3px;}
+  .video .meta .k{font-family:var(--mono);font-size:10px;letter-spacing:.18em;color:#8fa3c4;}
+  .video .meta .t{color:#fff;font-weight:500;margin:3px 0 5px;line-height:1.4;}
+  .video .meta .ts{font-family:var(--mono);font-size:12px;color:#101f38;background:var(--verdict);border-radius:5px;padding:1px 7px;}
+  .share-card{background:var(--ink);color:#fff;border-radius:16px;padding:26px 24px;position:relative;overflow:hidden;}
+  .share-card::after{content:"はえもり研究室";position:absolute;right:-6px;bottom:-8px;font-family:var(--serif);font-weight:800;font-size:60px;color:rgba(255,255,255,.05);white-space:nowrap;pointer-events:none;}
+  .share-card .sc-eye{font-family:var(--mono);font-size:10px;letter-spacing:.2em;color:#8fa3c4;}
+  .share-card .sc-row{display:flex;align-items:center;gap:14px;margin:12px 0 8px;position:relative;}
+  .share-card .sc-badge{width:52px;height:52px;border-radius:50%;flex:none;display:grid;place-items:center;font-family:var(--serif);font-weight:800;font-size:28px;color:#fff;background:var(--verdict);}
+  .share-card .sc-name{font-family:var(--serif);font-weight:700;font-size:26px;}
+  .share-card .sc-one{color:#c7d2e6;font-size:14px;position:relative;}
+  .share-btns{display:flex;gap:10px;margin-top:16px;}
+  .btn{flex:1;text-align:center;text-decoration:none;font-weight:700;font-size:14px;border-radius:10px;padding:12px;cursor:pointer;border:none;font-family:var(--sans);}
+  .btn-x{background:#fff;color:var(--ink);}
+  .btn-copy{background:transparent;color:#fff;border:1px solid #44567a;}
+  .btn:focus-visible{outline:3px solid var(--verdict);outline-offset:2px;}
+  footer{background:var(--ink);color:#c7d2e6;margin-top:44px;padding:30px 0 40px;}
+  .foot-links{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:18px;}
+  .foot-links a{flex:1 1 auto;text-align:center;min-width:140px;text-decoration:none;color:#fff;font-weight:500;font-size:14px;border:1px solid #33456a;border-radius:10px;padding:12px;}
+  .foot-links a:hover{background:#18294a;}
+  .disclaimer{font-size:11.5px;color:#7f8eab;line-height:1.7;}
+  .disclaimer b{color:#9fb0cc;font-weight:500;}
+  a:focus-visible{outline:3px solid var(--verdict);outline-offset:2px;border-radius:4px;}
+  @media (prefers-reduced-motion:reduce){.seg{transition:none;}.video{transition:none;}}
+  @media(max-width:480px){.seg{font-size:17px;}.badge{width:64px;height:64px;font-size:34px;}}
+</style>
+<script src="analytics.js" defer></script>
+</head>
+<body>
+  <div class="topbar"><div class="wrap">
+    <a class="brand" href="index.html">はえもり研究室<small>EVIDENCE CHECKER</small></a>
+    <nav><a href="index.html">成分一覧</a><a href="about.html">作り方</a></nav>
+  </div></div>
+
+  <header class="hero"><div class="wrap">
+    <p class="eyebrow">育毛エビデンス判定</p>
+    <h1 class="subject">デュタステリド<span class="latin">DUTASTERIDE</span></h1>
+    <p class="oneline">フィナステリドより強力に1型・2型両方の5αリダクターゼを阻害する薬。大規模な比較試験でフィナステリドを上回る発毛効果が示され、日本ではAGA治療薬として承認されている。一方、世界的には未承認の国が多く、悪夢など独自の副作用も報告されている。</p>
+  </div></header>
+
+  <div class="wrap">
+    <div class="verdict" aria-label="エビデンス判定">
+      <div class="verdict-head">
+        <div class="badge">◎</div>
+        <div class="verdict-label">
+          <div class="tag">Evidence Level</div>
+          <div class="word">確立 ─ 質の高い証拠で裏付け</div>
+        </div>
+      </div>
+      <div class="meter" role="img" aria-label="5段階中5段階目「確立」">
+        <div class="seg s-x" data-i="0">✕<span class="cap">俗説</span></div>
+        <div class="seg s-warn" data-i="1">⚠<span class="cap">注意</span></div>
+        <div class="seg s-tri" data-i="2">△<span class="cap">予備的</span></div>
+        <div class="seg s-o" data-i="3">○<span class="cap">有望</span></div>
+        <div class="seg s-oo active" data-i="4">◎<span class="cap">確立</span></div>
+      </div>
+      
+    </div>
+
+    <main>
+      <section>
+        <h2 class="sec-title"><span class="no">01</span>何が分かっているか</h2>
+        <div class="basis-sum"><span class="bs-t">このページの根拠</span><span class="bs b-src">📄 出典を確認 27件</span><span class="bs b-gen">📘 一般的な説明 2件</span><span class="bs b-unv">🎥 論文未確認 19件</span><span class="bs-ck">最終確認 2026年12月</span> <a class="bs-help" href="about.html">ラベルの意味</a></div>
+        <ul class="evidence-list">
+          <li class="b-src"><span class="bchip">📄 出典を確認</span><p>フィナステリドが2型5αリダクターゼのみを阻害するのに対し、デュタステリドは全身に分布する1型・2型の両方を阻害するため、より強力にDHTを減少させるとされる。</p><span class="cite">出典：Clark RV et al. 2004 / J Clin Endocrinol Metab（PMID 15126539）；Nickel JC 2004 / Rev Urol</span></li>
+          <li class="b-src"><span class="bchip">📄 出典を確認</span><p>男性917人を対象にした国際的なランダム化比較試験（24週間）では、デュタステリドは量が多いほど毛の本数と太さが増え、<b>0.5mgはフィナステリド1mgやプラセボより毛の本数が有意に多く増えた</b>。副作用の数や重さは各群で同程度だった。ただし製薬会社（GSK）の資金による試験で、期間は24週間に限られる。日本皮膚科学会のガイドライン（2017年版）では、男性へのデュタステリド内服はフィナステリド内服と並んで推奨度A（行うよう強く勧める）。</p><span class="cite">出典：Gubelin Harcha W et al. 2014 / J Am Acad Dermatol（PMID 24411083）；男性型および女性型脱毛症診療ガイドライン2017年版</span></li>
+          <li class="b-src"><span class="bchip">📄 出典を確認</span><p>前立腺肥大症の治療薬としては各国で承認されているが、米国ではAGA（男性型脱毛症）の治療薬として承認されているのはフィナステリド（プロペシア）で、デュタステリドはAGAでは承認されていない。AGA治療薬としての承認は日本・韓国など一部の国にとどまる。</p><span class="cite">出典：FDA Drug Safety Communication（5-ARI）</span></li>
+          <li class="b-src"><span class="bchip">📄 出典を確認</span><p>前立腺肥大症の男性399人を比べた試験では、24週間で血中DHTが<b>デュタステリド0.5mgで平均94.7%、フィナステリド5mgで平均70.8%</b>低下し、デュタステリドの方が強く、ばらつきも小さかった。</p><span class="cite">出典：Clark RV et al. 2004 / J Clin Endocrinol Metab（PMID 15126539）</span></li>
+          <li class="b-src"><span class="bchip">📄 出典を確認</span><p>デュタステリドの服用で血中テストステロン濃度は上昇するが、上昇しても正常範囲内にとどまったと報告されている。</p><span class="cite">出典：Clark RV et al. 2004 / J Clin Endocrinol Metab（PMID 15126539）</span></li>
+          <li class="b-src"><span class="bchip">📄 出典を確認</span><p>アメリカで多量飲酒の男性142人を対象にした12週間のランダム化比較試験（初日4mg、その後1mg/日）では、デュタステリド群の方がプラセボより<b>飲酒量が減り</b>、治療最後の1か月に危険な飲酒がなかった人は25%対6%だった。特に「つらさを紛らわすために飲む」傾向の強い人で効果が大きかったとされる。副作用は胃の不快感と性欲低下が多かった。</p><span class="cite">出典：Covault J et al. 2024 / J Clin Psychopharmacol（PMID 38684046）</span></li>
+          <li class="b-src"><span class="bchip">📄 出典を確認</span><p>デュタステリドは半減期が<b>約35日（約5週間）</b>と非常に長く、体内に長く残る（フィナステリドは数時間）。動画では、この性質を踏まえてフィナステリドから切り替える際に数週間の並行服用を勧めているが、並行服用の効果を確かめた研究ではない。</p><span class="cite">出典：Nickel JC 2004 / Rev Urol（表3）</span></li>
+          <li class="b-src"><span class="bchip">📄 出典を確認</span><p>2022年のスペインの多施設後ろ向き研究（541人）では、デュタステリドのメソセラピー（頭皮注射）は<b>3か月に1回</b>の頻度で行われることが多く、効果を評価できた86人の多くで改善が見られ、38.4%は著明な改善だった。痛みが最も多い副作用で、性的な副作用は見られなかったとされる。</p><span class="cite">出典：Saceda-Corralo D et al. 2022 / J Drugs Dermatol（PMID 35816059）</span></li>
+          <li class="b-gen"><span class="bchip">📘 一般的な説明</span><p>フィナステリド・デュタステリドとは別の仕組みとして、DHTは減らさずにアンドロゲン受容体への結合だけを妨げる「抗アンドロゲン薬」も研究されている。飲み薬のビカルタミドは前立腺がんの治療薬として現在も使われているが、男性のAGA治療薬としては承認されておらず、女性化乳房などの副作用が知られている。塗り薬のピリルタミド（KX-826）は開発中の段階（[[kx826]]の項を参照）。</p><span class="cite">出典：一般的な医学知識（教科書的な説明）</span></li>
+          <li class="b-src"><span class="bchip">📄 出典を確認</span><p>デュタステリドの服用は、フィナステリドと同様に<b>2型糖尿病のリスクがやや高い</b>こととの関連が報告されている。認知症については、服用開始直後はリスクが高く見えるが、服用期間が長くなると関連が見られなくなり、診断の機会が増えたことによる見かけ上の増加の可能性が指摘されている。</p><span class="cite">出典：Wei L et al. 2019 / BMJ（PMID 30971393）；Garcia-Argibay M et al. 2022 / JAMA Netw Open（PMID 36547981）</span></li>
+          <li class="b-src"><span class="bchip">📄 出典を確認</span><p>抜いた毛の毛包をテストステロンと一緒に培養した実験では、テストステロンで下がった発毛関連遺伝子（FGF7・IGF1・WNT5a）の発現が、<b>デュタステリドやフィナステリドを加えると元に戻った</b>と報告されている（製薬会社GSKの研究者による試験管内の実験）。</p><span class="cite">出典：Hatanaka T et al. 2022 / Singapore Med J（PMID 34157805）</span></li>
+          <li class="b-src"><span class="bchip">📄 出典を確認</span><p>2023年の韓国の全国データの研究では、膀胱がんと診断される前から5α還元酵素阻害薬を処方されていた男性は、α遮断薬だけの男性に比べて<b>膀胱がんの進行と死亡のリスクが低かった</b>と報告されている（観察研究であり、臨床試験ではない）。</p><span class="cite">出典：An MH et al. 2023 / JAMA Netw Open（韓国）</span></li>
+          <li class="b-src"><span class="bchip">📄 出典を確認</span><p>一方でイタリア・アメリカの共同研究では、アルファブロッカーと併用したフィナステリド・デュタステリドの服用は<b>膀胱がんの発症リスクに影響を与えなかった</b>とする結果が報告されており、上記の韓国の結果とは相反する。またスウェーデンの研究では、食道がん・胃がんの手術後にフィナステリド・デュタステリドを服用していた患者の生存率に着目した研究が行われたが、こちらも有意な関連は確認されなかったとされる。研究によって結果が分かれている点に留意が必要。</p><span class="cite">出典：Del Giudice F et al. 2023 / World J Urol；Rabbani S et al. 2023 / Acta Oncol</span></li>
+          <li class="b-src"><span class="bchip">📄 出典を確認</span><p>人間の抜け毛は<b>8〜9月ごろに最も多くなる</b>という研究がある。馬（雄）でも、テストステロンの1日の変動や平均値が年齢と季節によって変わることが報告されている。</p><span class="cite">出典：Randall VA, Ebling FJ 1991 / Br J Dermatol（PMID 2003996）；J Reprod Dev 1993（馬の研究）</span></li>
+          <li class="b-src"><span class="bchip">📄 出典を確認</span><p>雄馬22頭から季節ごとに24時間、1時間おきに採血した日本の研究では、<b>11〜17歳の馬ではテストステロンが昼と夜の2回ピークを持つ日内変動</b>を示し、20〜21歳の馬でははっきりした変動がなかった。DHTは低いままでピークは見られなかったとされる。</p><span class="cite">出典：J Reprod Dev 1993;39(5):j17（日本、雄馬22頭）</span></li>
+          <li class="b-src"><span class="bchip">📄 出典を確認</span><p>イギリスで健康な男性14人を18か月間、28日ごとに調べた研究では、頭皮の成長期の毛の割合が3月に最も高く9月に最も低くなり、<b>抜け毛の数は8〜9月ごろにピーク</b>になった。</p><span class="cite">出典：Randall VA, Ebling FJ 1991 / Br J Dermatol（PMID 2003996）</span></li>
+          <li class="b-src"><span class="bchip">📄 出典を確認</span><p>デュタステリドは用量に応じてDHTを下げ、<b>0.5mgで平均94.7%</b>低下する。それ以上に増やしても低下率はほぼ頭打ちになるとされる。</p><span class="cite">出典：Clark RV et al. 2004 / J Clin Endocrinol Metab（PMID 15126539）；Drugs &amp; Aging 2003 総説</span></li>
+          <li class="b-src"><span class="bchip">📄 出典を確認</span><p>デュタステリドは前立腺肥大症の治療薬として承認されている。前立腺がん予防の効果を調べたREDUCE試験（50〜75歳の男性8,231人、4年間）では、前立腺がんの診断は<b>19.9%対25.1%</b>と減った一方、3〜4年目に<b>悪性度の高いがん（グリソンスコア8〜10）が12件対1件</b>と多かった。2010年12月、FDAの諮問委員会は17対0で前立腺がん予防への適応拡大に反対した。</p><span class="cite">出典：Andriole GL ほか REDUCE試験（2010）；FDA腫瘍薬諮問委員会（2010年12月）</span></li>
+          <li class="b-src"><span class="bchip">📄 出典を確認</span><p>うつ病との関連を調べた大規模研究がある。2017年のカナダ（66歳以上の男性約9万3千人）では、服用開始から18か月は<b>うつ病リスクが約1.9倍、その後も約1.2倍</b>で、自傷も最初の18か月は約1.9倍だったが、自殺は増えていなかった。2022年のスウェーデン（男性約220万人）では、うつ病のリスクが<b>フィナステリドで約1.6倍、デュタステリドで約1.7倍</b>で、自殺との関連は見られなかった。</p><span class="cite">出典：Welk B et al. 2017 / JAMA Intern Med（PMID 28319231）；Garcia-Argibay M et al. 2022 / JAMA Netw Open（PMID 36547981）</span></li>
+          <li class="b-src"><span class="bchip">📄 出典を確認</span><p>認知症との関連については、2022年のスウェーデンの研究で服用開始後に認知症の診断が増えていたが、<b>服用期間が4年を超えると関連は統計的に有意でなくなり</b>、前立腺肥大症の受診で認知症が見つかりやすくなった影響の可能性が指摘されている。</p><span class="cite">出典：Garcia-Argibay M et al. 2022 / JAMA Netw Open（PMID 36547981）</span></li>
+          <li class="b-src"><span class="bchip">📄 出典を確認</span><p>2019年のイギリス（エジンバラ大学・UCLほか）と台湾の共同研究（前立腺肥大症の男性、イギリスで約5万5千人、平均5.2年追跡）では、新たな2型糖尿病の発症は1万人年あたり<b>デュタステリド76.2、フィナステリド76.6、タムスロシン60.3</b>で、5α還元酵素阻害薬の方がやや多かった（リスクは約1.3倍）。</p><span class="cite">出典：Wei L et al. 2019 / BMJ（PMID 30971393）</span></li>
+          <li class="b-src"><span class="bchip">📄 出典を確認</span><p>2022年のスウェーデン（カロリンスカ研究所、男性約35万人）の研究では、5α還元酵素阻害薬を使っても<b>前立腺がんで死亡するリスクは増えず、長く使うほどむしろ低かった</b>と報告されている。臨床試験で見られた悪性度の高いがんの増加は、がんが見つかりやすくなった影響だった可能性が指摘されている。</p><span class="cite">出典：Björnebo L et al. 2022 / JAMA Oncol（PMID 35587340）</span></li>
+          <li class="b-gen"><span class="bchip">📘 一般的な説明</span><p>デュタステリドは、HIV・C型肝炎ウイルスの治療薬として使われる<b>「リトナビル」との併用に注意が必要</b>とされる。リトナビルがデュタステリドの代謝を妨げることで血中濃度が上昇し、副作用のリスクが高まる可能性があるとされる。また<b>重度の肝機能障害がある人は服用しないよう</b>求められており、これらの注意点はフィナステリドには見られない、デュタステリドに特有のものとされる。</p><span class="cite">出典：一般的な医学知識（教科書的な説明）</span></li>
+          <li class="b-src"><span class="bchip">📄 出典を確認</span><p>献血についても両薬で扱いが異なり、デュタステリドは<b>服用中止後6ヶ月経過するまで</b>献血を控えるべきとされるのに対し、フィナステリドは<b>服用中止後1ヶ月経過すれば</b>献血可能とされる。この違いは体内残存期間（半減期）の差に基づくとされる。</p><span class="cite">出典：日本赤十字社「献血をご遠慮いただく場合」（服薬）</span></li>
+          <li class="b-src"><span class="bchip">📄 出典を確認</span><p>女性型脱毛症（FPHL）の患者では、副腎皮質ホルモンの一種であるアルドステロンの上昇や高血圧の発生率が高いという関連が報告されている。</p><span class="cite">出典：Arias-Santiago S et al. 2010 / Br J Dermatol</span></li>
+          <li class="b-src"><span class="bchip">📄 出典を確認</span><p>45歳時点で<b>前頭部の後退と中等度の頭頂部の薄毛</b>があった男性は、悪性度の高い前立腺がんのリスクが約1.4倍だった一方、悪性度の低いがんとは関連がなかったとする研究がある。</p><span class="cite">出典：Zhou CK et al. 2015 / J Clin Oncol（PLCO研究）</span></li>
+          <li class="b-src"><span class="bchip">📄 出典を確認</span><p>2023年のカナダ（オンタリオ州）の研究では、5α還元酵素阻害薬を始めた男性約9万3千人を調べたところ、フィナステリドを2年以上続けた人では膀胱がんと診断されるリスクが約14%低かった（ハザード比0.86）一方、デュタステリドでは統計的に意味のある低下は見られなかった（同0.92）。前述の韓国の研究とは結果が異なり、薬ごとのリスク評価はまだ定まっていない。</p><span class="cite">出典：Dekalo S et al. 2023 / Urol Oncol（PMID 36319553）</span></li>
+          <li class="b-src"><span class="bchip">📄 出典を確認</span><p>女性型脱毛症の女性126人（デュタステリド入り注射86人、生理食塩水40人）を比べた研究では、デュタステリド入りのメソセラピーで写真評価や毛の太さに改善が見られたと報告されている。</p><span class="cite">出典：Moftah N et al. / J Eur Acad Dermatol Venereol（PMID 22486925）</span></li>
+          <li class="b-src"><span class="bchip">📄 出典を確認</span><p>同じ研究では、<b>ひげは1〜2月に伸びが最も遅く、7月には冬より約60%速く伸び</b>、太ももの毛も似た季節変動を示した。一方、手足の爪の伸びには季節変動が見られなかった。</p><span class="cite">出典：Randall VA, Ebling FJ 1991 / Br J Dermatol（PMID 2003996）</span></li>
+        </ul>
+        <details class="unverified"><summary>参考情報（論文未確認）19件を見る</summary><p class="unv-note">動画では紹介しましたが、もとになった論文をまだ確認できていない情報です。判定の材料にはしていません。</p><ul class="evidence-list"><li class="b-unv"><span class="bchip">🎥 論文未確認</span><p>脳内にはほぼ1型の5αリダクターゼしか存在せず、これを阻害するとGABAの働きを助ける神経ステロイド（アロプレグナノロン、3α,5α-テトラヒドロプロゲステロン）の産生が減少し、GABAの機能低下を通じて悪夢・不眠などの症状につながる可能性があるとされる。2型のみを阻害するフィナステリドはこの経路に影響しないとされる。</p></li><li class="b-unv"><span class="bchip">🎥 論文未確認</span><p>服用頻度と抑制率の関係について、<b>2日に1回</b>の服用でもDHT抑制率は80%を超え、<b>3日に1回</b>でもフィナステリド毎日服用時の抑制率より強い水準を維持し、<b>5日に1回</b>まで間隔を空けるとおおむねフィナステリド毎日服用と同程度の抑制率になるとする報告がある。</p></li><li class="b-unv"><span class="bchip">🎥 論文未確認</span><p>デュタステリドの局所投与（メソセラピー：頭皮への微量注射）に関する研究は2009年から段階的に進められ、<b>0.005%という極めて低濃度</b>の段階から始まり副作用なく効果が確認された後、濃度を上げながら2017年には一部地域での社会実験、2018年には概要薬・服用薬双方の比較研究が行われたとされる。この局所投与では<b>全身の血中DHT抑制率が1%未満</b>にとどまる一方、効果は服用薬に近いレベルが得られたと報告されている。</p></li><li class="b-unv"><span class="bchip">🎥 論文未確認</span><p>DHTと全身の健康リスクに関する研究として、30歳未満で若ハゲ（初期脱毛）を発症した男性は虚血性心疾患のリスクが高い、ハミルトン分類3型以上（頭頂部の脱毛が進行した状態）の男性は正常な男性より動脈硬化のリスクが著しく高い、前頭部型の脱毛症は血清コレステロール値・血圧の上昇と関連する、といった相関が報告されているとされる。ただしこれらはAGAとの相関であり直接の因果関係を示すものではなく（アイスの売上と水難事故の相関に例えられ、双方がDHTという共通因子に関連しているだけという説明がなされている）、適度な運動・血液サラサラ対策・定期健診など生活習慣への注意喚起として紹介されている。</p></li><li class="b-unv"><span class="bchip">🎥 論文未確認</span><p>エストロゲンが脳の<b>扁桃体</b>（恐怖・不安を感じる部位）で増えると不安・うつ症状につながりやすくなり、<b>視床</b>で増えると協調性が低下し自己中心的な行動が増える、とする研究が報告されている。これは女性が育児・外敵からの防御のために攻撃性・警戒心を高める生存戦略に由来すると考察されており、動物実験や死後脳の解析に加え、生きた人間の脳でも再現されたとされる。デュタステリドの服用でテストステロンからエストロゲンへの変換量が増える可能性があることを踏まえると、服用者が苛立ちや協調性低下を感じた場合、薬の影響である可能性を認識し一旦冷静になることが勧められている。</p></li><li class="b-unv"><span class="bchip">🎥 論文未確認</span><p>デュタステリドのAGA治療における服用量は前立腺肥大症治療時と同じ0.5mgのまま販売されており、AGA用に減量されたフィナステリド（前立腺肥大症治療用5mgに対し1mgに減量）とは対照的である。この点を踏まえ、日本で毎日0.5mgを服用している場合は週2回程度、少なくとも週1回程度への減量を検討する価値があるという個人的な見解が動画内で述べられている。</p></li><li class="b-unv"><span class="bchip">🎥 論文未確認</span><p>デュタステリド服用によって血中テストステロン濃度が上昇することに関連し、<b>テストステロンの増加が骨密度の改善につながるとする研究がある</b>との紹介がされている。高齢者の骨折リスクを踏まえ、テストステロン増加が骨の健康にプラスに働く可能性が指摘されている。</p></li><li class="b-unv"><span class="bchip">🎥 論文未確認</span><p>アメリカでは50代男性の約半数、日本では60代男性の約31%が、症状として現れていない低悪性度（グリソンスコア6以下）の前立腺がんを潜在的に持っているとされる背景情報が紹介されている。高悪性度前立腺がんの増加リスクを議論する際は、こうした背景有病率の高さも踏まえて考える必要があるとされる。</p></li><li class="b-unv"><span class="bchip">🎥 論文未確認</span><p>5α還元酵素阻害薬の服用と肺がんのリスク上昇（<b>約2.5倍</b>）を関連づける報告もあるとされる（既存の胃がん・大腸がん・膀胱がんのリスクとは別の指摘）。</p></li><li class="b-unv"><span class="bchip">🎥 論文未確認</span><p>マウスを用いた社会的隔離実験では、アロプレグナノロンの脳内濃度が<b>最大50%減少</b>し、攻撃性の増加や不眠といった症状が見られたと報告されている。GABA機能低下による悪夢・不眠等のメカニズムを裏付ける動物実験的な根拠の一つとして紹介されている。</p></li><li class="b-unv"><span class="bchip">🎥 論文未確認</span><p>デュタステリドは1型5αリダクターゼを<b>70〜90%阻害</b>するという具体的な数値が紹介されている。</p></li><li class="b-unv"><span class="bchip">🎥 論文未確認</span><p>オックスフォード大学の研究として、白人男性の抜け毛本数は<b>3月に平均30本/日、9月に平均60本/日</b>という季節変動が報告されている（既存の男性15人を対象にした研究とは別のイギリスの研究とされる）。</p></li><li class="b-unv"><span class="bchip">🎥 論文未確認</span><p>スペインの治療ガイドラインでは、AGA治療の第一選択としてデュタステリドと経口ミノキシジルの併用が位置づけられており、女性にも適用されるとされる。フィナステリドと外用ミノキシジルの承認が中心となっている世界標準の考え方とは異なる位置づけである点が紹介されている。</p></li><li class="b-unv"><span class="bchip">🎥 論文未確認</span><p>アンドロゲン受容体（AR）遺伝子をCRISPR-Cas9で編集する技術は2020年頃に既に特許が取得され他の医療分野では実用化が進んでいるとされ、将来的に薄毛治療への応用が期待されるとされる。</p></li><li class="b-unv"><span class="bchip">🎥 論文未確認</span><p>マウスを用いた強制水泳実験では、3α-アンドロスタンジオールが減少すると、水中から出口を探す行動（ストレスへの対処行動とされる）を取らなくなる傾向が報告されている。</p></li><li class="b-unv"><span class="bchip">🎥 論文未確認</span><p>肝臓保護作用があるとされるサプリメント「ミルクシスル（マリアアザミ）」への言及もある。</p></li><li class="b-unv"><span class="bchip">🎥 論文未確認</span><p>ウコン・ビタミンB2・ビタミンB3・亜鉛は、DHTを3α-アンドロスタンジオールへ変換する酵素（3α-HSD）を活性化するとされる。</p></li><li class="b-unv"><span class="bchip">🎥 論文未確認</span><p>アロプレグナノロンと対になる物質とされる「イソプレグナノロン（3β-アンドロスタンジオール）」には、抗炎症作用があるとされる。</p></li><li class="b-unv"><span class="bchip">🎥 論文未確認</span><p>フィナステリド・デュタステリドは、既存で触れた腸内細菌を介した経路とは別に、プロゲステロンからジヒドロプロゲステロンを経てアロプレグナノロンに至る経路そのものも直接阻害するという機序が説明されている。</p></li></ul></details>
+      </section>
+
+      <section>
+        <h2 class="sec-title"><span class="no">02</span>注意点と限界</h2>
+        <ul class="caveats">
+          <li>悪夢の発生メカニズムは動画内で個人の推測を含む形で説明されており、確立された医学的コンセンサスとして断定されているわけではない。</li>
+          <li>AGAは生命に関わらない良性疾患とされ、服用量の調整（週1回に減らす等）やフィナステリドへの切り替えなど、薬との付き合い方は必ず医師と相談の上で判断すべき事項。</li>
+          <li>世界的にAGA治療薬としての承認国が少ない背景は動画内でも明確にされておらず、慎重な情報収集が必要。</li>
+          <li>個人の体験談として、服用開始から約1年後に勃起不全・性欲低下、1年半後に精巣の痛みを自覚したという報告がある。数字で表れにくい性欲の変化は自覚まで時間がかかることがあるとされ、あくまで個人差の大きい一例である点に留意。</li>
+          <li>別の個人の体験談では、服用開始から半年で性欲低下・うつ症状っぽい無感情の状態、1年で勃起不全、1年2ヶ月で精巣の痛み、1年半で精子量の減少・オーガズムの快感減少が現れ、服用頻度を減らしても改善しなかったため服用を中止したという、より詳細な時系列の報告もある。塗るタイプのデュタステリドも試されたが、匂い・乾燥待ちなど手間がかかることを理由に中止されている。</li>
+          <li>薄毛のなりやすさ・薬の効きやすさは、DHTの量そのものよりも<b>アンドロゲン受容体の感受性（CAGリピート率という遺伝子検査で調べられる）</b>に左右される可能性が示唆されている（フィナステリドの項も参照）。</li>
+          <li>中止後も症状の一部が続くと訴える例（ポストフィナステリド症候群と同様の訴え）が一部で報告されている。また、精神症状の関連を否定した過去の研究に製薬会社からの資金提供によるバイアスがあった可能性を懸念する声もあるが、これは動画内での推測であり実証されたものではない。</li>
+          <li>GABAの機能低下は不安・うつ・攻撃性・認知症のリスクと関連するとされてきたが、<b>パーキンソン病</b>との関連を指摘する動画もある。GABA関連症状への対処として抗うつ薬フルオキセチン（SSRI）の使用が研究された例もあるとされるが、フルオキセチン自体にも副作用があり、あくまで一つの選択肢として紹介されているにとどまる。</li>
+          <li>フィナステリドからデュタステリドへ切り替える際に十分な並行服用期間を設けなかったことで、一時的に薄毛が悪化したという体験談がある。切り替えを検討する場合は自己判断で急に薬を変えず、必ず医師に相談の上でスケジュールを決めること。</li>
+          <li>本項の評価当初はフィナステリドはアロプレグナノロン経路に影響しないとされていたが、その後の研究解説では、フィナステリドでも程度は軽いものの同様の影響が起こりうるとされている。動画間で見解が更新されている点に留意。</li>
+          <li>デュタステリドは体内残存期間が長く（2週間〜1ヶ月半程度残るとされる）、フィナステリド（血中半減期4〜6時間、効果は約72時間とされる）に比べて体調変化が出た場合に薬が体から抜けるまで時間がかかるとされる。副作用が心配な場合は、まず残存期間の短いフィナステリドで体調を確認してから検討するのも一つの方法とされる。</li>
+          <li>日本皮膚科学会のAGA診療ガイドライン（2017年版）ではデュタステリドの推奨度は「A（強く勧める）」とされる一方、米国FDAはAGA治療薬としての承認を見送っており、大規模な第三相試験（ヒトでの本格的な有効性・安全性確認試験）はまだ不十分とする指摘がある。国・団体によって評価が分かれている点に留意し、権威ある団体の推奨を鵜呑みにせず多方面から情報を集めることが推奨される。</li>
+          <li>服用（内服）からメソセラピーや塗るタイプへ切り替えた個人の体験談として、副作用を抑えつつ効果を維持できたとする報告がある一方、フケが増えるなど別の頭皮トラブルを感じ、フィナステリドの服用に戻したという報告もあり、個人差が大きい点に留意。</li>
+          <li>デュタステリドはフィナステリドと比べ、DHT抑制率で約3倍、うつ症状の発生率で約100倍、性的悪影響の発生率で約120〜130倍という数字が動画内で紹介されているが、これは一つの動画内での目安であり、厳密な比較試験に基づく数値ではない点に留意。</li>
+          <li>妊活・妊娠を考える場合の服用中止からの待機期間について、動画によって「2週間〜1ヶ月半程度で体外に排出される」とする説明と「（血中半減期が約4週間のため）半年程度は待つべき」とするより慎重な説明の両方が見られる。半減期が長い薬剤であるため、安全を期すなら医師に相談の上で余裕を持った期間を置くことが推奨される。</li>
+          <li>服用頻度とDHT抑制率の関係について、毎日服用で91%前後、5日に1回まで間隔を空けても理論計算上は84%程度に抑制率が留まるとする説明がある。これはフィナステリド毎日服用時（69%前後）よりなお高い水準であり、別の動画にあった「5日に1回まで空けるとフィナステリドの毎日服用と同程度になる」という説明とは数値が食い違っている。動画間で計算方法や前提が異なる可能性があり、正確な数値は今後の情報整理が必要。</li>
+          <li>女性ホルモン（エストロゲン）増加による性格変化（攻撃性の増加・協調性の低下）の研究は、動画内の紹介にとどまり詳細な引用元は確認できていない。あくまで参考情報であり、体調や気分の変化を感じた場合は自己判断せず医師に相談すること。</li>
+          <li>0.5mg・0.1mg・0.05mgという<b>用量（減薬）ベース</b>のDHT抑制率（91%/84%/50%）と、毎日・3日に1回・5日に1回という<b>服用頻度ベース</b>のDHT抑制率（91%/84%前後）が、別の動画でそれぞれ紹介されており数値が酷似している。動画によって同じ91%・84%という数値を「用量を減らした場合」と「頻度を減らした場合」の両方の説明に用いている可能性があり、どちらの前提に基づく数値なのか、視聴時は動画ごとの文脈に注意が必要。</li>
+          <li>うつ病・認知症・糖尿病のリスクに関する研究はいずれも、服用量（0.5mg・週2回など具体的な用量）が明記されていない場合が多く、量の違いによってリスクがどう変わるかは今後の研究課題とされる。また糖尿病の研究では、前立腺肥大症患者という母集団自体の年齢・性別による交絡の影響を完全には排除できていない点に留意。</li>
+          <li>馬を対象にした研究について、動画によって<b>高齢の馬のDHTが最も高くなる季節が「秋」と紹介される場合と「春」と紹介される場合があり</b>、内容に食い違いが見られる。どちらが正確な引用か視聴時は注意が必要（人間の抜け毛が9月にピークを迎えるという話とセットで語られることが多いのは「秋」バージョンの方）。</li>
+          <li>テストステロン増加と骨密度改善の関連については、動画内での紹介にとどまり具体的な研究名・対象者数などの詳細は確認できていない。あくまで参考情報として扱うこと。</li>
+          <li>リトナビルとの併用注意・重度肝機能障害の禁忌・献血の待機期間については、動画内での紹介にとどまり一次資料までは確認できていない。持病がある場合や献血を予定している場合は自己判断せず、必ず医師（または献血受付窓口）に相談すること。</li>
+          <li>肺がんリスクを2.5倍とする報告は、絶対リスク（ASR）など詳細な算出方法が動画内で明確にされておらず、数値の解釈には注意が必要。</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2 class="sec-title"><span class="no">03</span>動画でくわしく</h2>
+        <a class="video" href="https://youtu.be/U_DL4_Yr_fU">
+          <span class="thumb"><span class="play" aria-hidden="true"></span></span>
+          <span class="meta">
+            <span class="k">髪が生える研究論文</span>
+            <span class="t">5αリダクターゼが脳に与える影響</span>
+            <span class="ts">▶ 00:00 から該当</span>
+          </span>
+        </a>
+      </section>
+
+      <section>
+        <div class="share-card">
+          <div class="sc-eye">EVIDENCE VERDICT</div>
+          <div class="sc-row">
+            <div class="sc-badge">◎</div>
+            <div class="sc-name">デュタステリド</div>
+          </div>
+          <div class="sc-one">フィナステリドより強力に1型・2型両方の5αリダクターゼを阻害する薬。大規模な比較試験でフィナステリドを上回る発毛効果が示され、日本ではAGA治療薬として承認されている。一方、世界的には未承認の国が多く、悪夢など独自の副作用も報告されている。</div>
+          <div class="share-btns">
+            <a class="btn btn-x" id="shareX" href="#" target="_blank" rel="noopener">Xでシェア</a>
+            <button class="btn btn-copy" id="copyBtn" type="button">結果をコピー</button>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <footer><div class="wrap">
+    <div class="foot-links">
+      <a href="https://haemori-lab.github.io/">はえもり研究室</a>
+      <a href="about.html">このサイトの作り方</a>
+      <a href="https://mobile.twitter.com/oppp7iq">X（旧Twitter）</a>
+      <a href="https://amzn.asia/d/03b6PEBt">Kindle『髪が生える科学』</a>
+    </div>
+    <p class="disclaimer"><b>本サイトについて：</b>掲載内容は研究論文をもとにした情報提供であり、診断・治療・特定商品の推奨ではありません。判定は現時点のエビデンスの強さを表すもので、効果を保証するものではありません。治療の判断は医師にご相談ください。</p>
+  </div></footer>
+
+<script>
+  (function(){
+    var active = 4;
+    var segs = document.querySelectorAll('.seg');
+    var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    function light(){segs.forEach(function(s,i){if(i<=active){if(reduce){s.classList.add('on');}else{setTimeout(function(){s.classList.add('on');},i*140);}}});}
+    if(reduce){light();}else{setTimeout(light,250);}
+  })();
+  var shareText = "【デュタステリド】育毛エビデンス判定：◎確立\nフィナステリドより強力に1型・2型両方の5αリダクターゼを阻害する薬。大規模な比較試験でフィナステリドを上回る発毛効果が示され、日本ではAGA治療薬として承認されている。一方、世界的には未承認の国が多く、悪夢など独自の副作用も報告されている。\n#髪が生える研究論文 #はえもり研究室";
+  var pageUrl = window.location.href;
+  document.getElementById('shareX').addEventListener('click',function(e){e.preventDefault();window.open("https://twitter.com/intent/tweet?text="+encodeURIComponent(shareText)+"&url="+encodeURIComponent(pageUrl),'_blank','noopener');});
+  document.getElementById('copyBtn').addEventListener('click',function(){var self=this;navigator.clipboard.writeText(shareText+"\n"+pageUrl).then(function(){var old=self.textContent;self.textContent="コピーしました";setTimeout(function(){self.textContent=old;},1600);}).catch(function(){self.textContent="コピーできませんでした";});});
+</script>
+</body>
+</html>

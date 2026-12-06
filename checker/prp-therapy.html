@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PRP療法は効く？血小板を使った育毛治療を論文で検証 | はえもり研究室</title>
+<meta name="description" content="自己血液から血小板を抽出して頭皮に注入するPRP療法の効果を研究論文ベースで判定。臨床試験の結果と費用感、研究の限界をまとめました。">
+<meta property="og:title" content="PRP療法は効く？血小板を使った育毛治療を論文で検証">
+<meta property="og:description" content="自己血液から血小板を抽出して頭皮に注入するPRP療法の効果を研究論文ベースで判定。臨床試験の結果と費用感、研究の限界をまとめました。">
+<meta property="og:type" content="article">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;600;700;800&family=Zen+Kaku+Gothic+New:wght@400;500;700&family=Roboto+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#101f38;--ink-soft:#3a4b66;--paper:#f4f6fa;--card:#fff;--line:#dde3ee;--muted:#6b7890;
+    --s-x:#c0392b;--s-warn:#e08a2b;--s-tri:#c9a227;--s-o:#4ca36b;--s-oo:#1e7a46;
+    --verdict:#4ca36b;
+    --serif:"Shippori Mincho",serif;--sans:"Zen Kaku Gothic New",sans-serif;--mono:"Roboto Mono",monospace;
+  }
+  *{box-sizing:border-box;}
+  html{-webkit-text-size-adjust:100%;}
+  body{margin:0;font-family:var(--sans);color:var(--ink);background:var(--paper);line-height:1.85;font-size:16px;-webkit-font-smoothing:antialiased;}
+  .wrap{max-width:720px;margin:0 auto;padding:0 20px;}
+  .topbar{background:var(--ink);color:#fff;}
+  .topbar .wrap{display:flex;align-items:center;justify-content:space-between;height:52px;}
+  .brand{font-family:var(--serif);font-weight:700;font-size:16px;letter-spacing:.04em;color:#fff;text-decoration:none;}
+  .brand small{font-family:var(--mono);font-weight:400;font-size:10px;letter-spacing:.18em;display:block;color:#9fb0cc;margin-top:1px;}
+  .topbar nav a{color:#c7d2e6;text-decoration:none;font-size:13px;margin-left:16px;}
+  .topbar nav a:hover{color:#fff;}
+  .hero{position:relative;background:var(--ink);color:#fff;padding:34px 0 40px;overflow:hidden;}
+  .hero::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px);background-size:26px 26px;-webkit-mask-image:linear-gradient(180deg,#000,transparent 85%);mask-image:linear-gradient(180deg,#000,transparent 85%);pointer-events:none;}
+  .hero .wrap{position:relative;}
+  .eyebrow{font-family:var(--mono);font-size:11px;letter-spacing:.22em;color:#8fa3c4;text-transform:uppercase;margin:0 0 14px;}
+  .subject{font-family:var(--serif);font-weight:800;font-size:clamp(38px,9vw,64px);line-height:1.05;margin:0;letter-spacing:.01em;}
+  .subject .latin{display:block;font-family:var(--mono);font-weight:400;font-size:13px;letter-spacing:.14em;color:#9fb0cc;margin-top:10px;}
+  .oneline{font-family:var(--serif);font-size:clamp(16px,4.4vw,19px);color:#e6ecf6;margin:20px 0 0;font-weight:500;border-left:3px solid var(--verdict);padding-left:14px;}
+  .verdict{margin:-26px auto 0;background:var(--card);border:1px solid var(--line);border-radius:14px;box-shadow:0 18px 40px -24px rgba(16,31,56,.45);padding:26px 22px 24px;position:relative;z-index:2;}
+  .verdict-head{display:flex;align-items:center;gap:16px;margin-bottom:22px;}
+  .badge{flex:none;width:74px;height:74px;border-radius:50%;display:grid;place-items:center;font-family:var(--serif);font-weight:800;font-size:40px;color:#fff;background:var(--verdict);box-shadow:0 8px 20px -8px var(--verdict);}
+  .verdict-label .tag{font-family:var(--mono);font-size:11px;letter-spacing:.16em;color:var(--muted);text-transform:uppercase;}
+  .verdict-label .word{font-family:var(--serif);font-weight:700;font-size:23px;line-height:1.3;margin-top:2px;}
+  .meter{display:flex;gap:6px;}
+  .seg{flex:1;text-align:center;padding:9px 2px 8px;border-radius:8px;background:#eef1f7;color:#aab3c6;font-family:var(--serif);font-weight:700;font-size:20px;position:relative;transform:scaleY(.9);opacity:.55;transition:transform .5s ease,opacity .5s ease;}
+  .seg .cap{display:block;font-family:var(--mono);font-weight:500;font-size:9px;letter-spacing:.08em;margin-top:3px;color:inherit;}
+  .seg.on{color:#fff;transform:scaleY(1);opacity:1;}
+  .seg.s-x.on{background:var(--s-x);}
+  .seg.s-warn.on{background:var(--s-warn);}
+  .seg.s-tri.on{background:var(--s-tri);}
+  .seg.s-o.on{background:var(--s-o);}
+  .seg.s-oo.on{background:var(--s-oo);}
+  .seg.active{outline:2px solid var(--ink);outline-offset:2px;}
+  main{padding:40px 0 10px;}
+  section{margin-bottom:38px;}
+  .sec-title{font-family:var(--serif);font-weight:700;font-size:21px;margin:0 0 16px;display:flex;align-items:baseline;gap:10px;}
+  .sec-title .no{font-family:var(--mono);font-size:12px;color:var(--verdict);letter-spacing:.1em;font-weight:500;}
+  .evidence-list{list-style:none;margin:0;padding:0;}
+  .evidence-list li{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin-bottom:12px;}
+  .evidence-list p{margin:0;}
+  .cite{display:inline-block;margin-top:8px;font-family:var(--mono);font-size:12px;color:var(--ink-soft);background:#eef1f7;border-radius:6px;padding:3px 9px;}
+  .cite.todo{background:#fff3d6;color:#8a6410;border:1px dashed #d9b24a;}
+  .bchip{display:inline-block;font-size:11.5px;font-weight:700;border-radius:999px;padding:1px 10px;margin-bottom:6px;}
+  .b-src .bchip{background:#e3f1e8;color:#1e6b3d;}
+  .b-gen .bchip{background:#e6edf8;color:#2c4f86;}
+  .b-unv .bchip{background:#eceef2;color:#6b7890;}
+  .evidence-list li.b-unv{background:#f7f8fa;color:#4a5670;}
+  .basis-sum{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:0 0 14px;font-size:12.5px;}
+  .basis-sum .bs-t{font-weight:700;width:100%;font-size:13px;}
+  .basis-sum .bs{border-radius:999px;padding:2px 10px;font-weight:500;}
+  .basis-sum .bs.b-src{background:#e3f1e8;color:#1e6b3d;}
+  .basis-sum .bs.b-gen{background:#e6edf8;color:#2c4f86;}
+  .basis-sum .bs.b-unv{background:#eceef2;color:#6b7890;}
+  .basis-sum .bs-ck{color:var(--muted);font-family:var(--mono);font-size:11.5px;}
+  .basis-sum .bs-help{color:var(--muted);font-size:11.5px;margin-left:auto;}
+  details.unverified{margin-top:6px;border:1px dashed #c6cddb;border-radius:12px;padding:10px 14px;background:#fbfbfd;}
+  details.unverified summary{cursor:pointer;font-weight:700;font-size:14px;color:#4a5670;}
+  .unv-note{font-size:12.5px;color:var(--muted);margin:8px 0 10px;}
+  .v-note{margin:16px 0 0;font-size:13px;color:#8a6410;background:#fff3d6;border-radius:8px;padding:8px 12px;}
+  .caveats{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:6px 20px;list-style:none;margin:0;}
+  .caveats li{padding:12px 0;border-bottom:1px solid var(--line);}
+  .caveats li:last-child{border-bottom:none;}
+  .video{display:flex;gap:16px;align-items:center;text-decoration:none;color:inherit;background:var(--ink);border-radius:14px;padding:16px 18px;transition:transform .2s ease;}
+  .video:hover{transform:translateY(-2px);}
+  .video .thumb{flex:none;width:96px;height:64px;border-radius:8px;background:linear-gradient(135deg,#1d3355,#0c1830);display:grid;place-items:center;}
+  .play{width:34px;height:34px;border-radius:50%;background:#fff;display:grid;place-items:center;}
+  .play::after{content:"";border-left:11px solid var(--ink);border-top:7px solid transparent;border-bottom:7px solid transparent;margin-left:3px;}
+  .video .meta .k{font-family:var(--mono);font-size:10px;letter-spacing:.18em;color:#8fa3c4;}
+  .video .meta .t{color:#fff;font-weight:500;margin:3px 0 5px;line-height:1.4;}
+  .video .meta .ts{font-family:var(--mono);font-size:12px;color:#101f38;background:var(--verdict);border-radius:5px;padding:1px 7px;}
+  .share-card{background:var(--ink);color:#fff;border-radius:16px;padding:26px 24px;position:relative;overflow:hidden;}
+  .share-card::after{content:"はえもり研究室";position:absolute;right:-6px;bottom:-8px;font-family:var(--serif);font-weight:800;font-size:60px;color:rgba(255,255,255,.05);white-space:nowrap;pointer-events:none;}
+  .share-card .sc-eye{font-family:var(--mono);font-size:10px;letter-spacing:.2em;color:#8fa3c4;}
+  .share-card .sc-row{display:flex;align-items:center;gap:14px;margin:12px 0 8px;position:relative;}
+  .share-card .sc-badge{width:52px;height:52px;border-radius:50%;flex:none;display:grid;place-items:center;font-family:var(--serif);font-weight:800;font-size:28px;color:#fff;background:var(--verdict);}
+  .share-card .sc-name{font-family:var(--serif);font-weight:700;font-size:26px;}
+  .share-card .sc-one{color:#c7d2e6;font-size:14px;position:relative;}
+  .share-btns{display:flex;gap:10px;margin-top:16px;}
+  .btn{flex:1;text-align:center;text-decoration:none;font-weight:700;font-size:14px;border-radius:10px;padding:12px;cursor:pointer;border:none;font-family:var(--sans);}
+  .btn-x{background:#fff;color:var(--ink);}
+  .btn-copy{background:transparent;color:#fff;border:1px solid #44567a;}
+  .btn:focus-visible{outline:3px solid var(--verdict);outline-offset:2px;}
+  footer{background:var(--ink);color:#c7d2e6;margin-top:44px;padding:30px 0 40px;}
+  .foot-links{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:18px;}
+  .foot-links a{flex:1 1 auto;text-align:center;min-width:140px;text-decoration:none;color:#fff;font-weight:500;font-size:14px;border:1px solid #33456a;border-radius:10px;padding:12px;}
+  .foot-links a:hover{background:#18294a;}
+  .disclaimer{font-size:11.5px;color:#7f8eab;line-height:1.7;}
+  .disclaimer b{color:#9fb0cc;font-weight:500;}
+  a:focus-visible{outline:3px solid var(--verdict);outline-offset:2px;border-radius:4px;}
+  @media (prefers-reduced-motion:reduce){.seg{transition:none;}.video{transition:none;}}
+  @media(max-width:480px){.seg{font-size:17px;}.badge{width:64px;height:64px;font-size:34px;}}
+</style>
+<script src="analytics.js" defer></script>
+</head>
+<body>
+  <div class="topbar"><div class="wrap">
+    <a class="brand" href="index.html">はえもり研究室<small>EVIDENCE CHECKER</small></a>
+    <nav><a href="index.html">成分一覧</a><a href="about.html">作り方</a></nav>
+  </div></div>
+
+  <header class="hero"><div class="wrap">
+    <p class="eyebrow">育毛エビデンス判定</p>
+    <h1 class="subject">PRP療法（多血小板血漿療法）<span class="latin">PLATELET-RICH PLASMA (PRP) THERAPY</span></h1>
+    <p class="oneline">自分の血液から抽出した血小板を頭皮に注入する治療法。臨床試験の多くで効果が報告されているが、作り方や回数が統一されておらず、費用も高い。</p>
+  </div></header>
+
+  <div class="wrap">
+    <div class="verdict" aria-label="エビデンス判定">
+      <div class="verdict-head">
+        <div class="badge">○</div>
+        <div class="verdict-label">
+          <div class="tag">Evidence Level</div>
+          <div class="word">有望 ─ 一定の証拠がある</div>
+        </div>
+      </div>
+      <div class="meter" role="img" aria-label="5段階中4段階目「有望」">
+        <div class="seg s-x" data-i="0">✕<span class="cap">俗説</span></div>
+        <div class="seg s-warn" data-i="1">⚠<span class="cap">注意</span></div>
+        <div class="seg s-tri" data-i="2">△<span class="cap">予備的</span></div>
+        <div class="seg s-o active" data-i="3">○<span class="cap">有望</span></div>
+        <div class="seg s-oo" data-i="4">◎<span class="cap">確立</span></div>
+      </div>
+      
+    </div>
+
+    <main>
+      <section>
+        <h2 class="sec-title"><span class="no">01</span>何が分かっているか</h2>
+        <div class="basis-sum"><span class="bs-t">このページの根拠</span><span class="bs b-src">📄 出典を確認 2件</span><span class="bs b-gen">📘 一般的な説明 1件</span><span class="bs b-unv">🎥 論文未確認 1件</span><span class="bs-ck">最終確認 2026年12月</span> <a class="bs-help" href="about.html">ラベルの意味</a></div>
+        <ul class="evidence-list">
+          <li class="b-gen"><span class="bchip">📘 一般的な説明</span><p>PRP（Platelet-Rich Plasma、多血小板血漿）療法は、自分の血液を採取し遠心分離機にかけて<b>血小板を多く含む血漿を抽出</b>し、それを頭皮に注入する治療法。血小板に含まれる成長因子が毛包の活性化を促すと考えられている。</p><span class="cite">出典：一般的な医学知識（教科書的な説明）</span></li>
+          <li class="b-src"><span class="bchip">📄 出典を確認</span><p>PRPと発毛の研究には、2011年の日本の滝川らの報告（新しい担体を加えたPRPの発毛効果）などがあり、AGAに対するPRPの論文は2009〜2019年に<b>指数関数的に増えた</b>とされる。</p><span class="cite">出典：Takikawa M et al. 2011 / Dermatol Surg 37:1721；Gentile P, Garcovich S 2020 / Int J Mol Sci</span></li>
+          <li class="b-src"><span class="bchip">📄 出典を確認</span><p>2020年のイタリアの系統的レビューでは、最初に見つかった163件の論文のうち条件に合う臨床試験12件を分析し、<b>84%の研究でPRPがAGAに良い効果</b>を示したとされる。ただし統計的にはっきり改善を示したのは半分ほどで、プラセボと比べて<b>有意な改善がなかった</b>という比較試験（女性や男性の小規模試験）もある。</p><span class="cite">出典：Gentile P, Garcovich S 2020 / Int J Mol Sci 21(8):2702（ローマ・トル・ヴェルガタ大学）</span></li>
+        </ul>
+        <details class="unverified"><summary>参考情報（論文未確認）1件を見る</summary><p class="unv-note">動画では紹介しましたが、もとになった論文をまだ確認できていない情報です。判定の材料にはしていません。</p><ul class="evidence-list"><li class="b-unv"><span class="bchip">🎥 論文未確認</span><p>ヨーロッパでは薄毛治療における<b>標準的な選択肢の一つ</b>として位置づけられているとされる。</p></li></ul></details>
+      </section>
+
+      <section>
+        <h2 class="sec-title"><span class="no">02</span>注意点と限界</h2>
+        <ul class="caveats">
+          <li>自己血液を使う治療のため個人差が大きく、効果の程度を一律に保証するものではない。</li>
+          <li>費用感については情報源によって「高額」「中程度」など評価が分かれており、クリニックや国によって幅がある点に留意（本サイトの別項目でも言及があるが、価格帯の記載は情報源により異なる）。</li>
+          <li>医療行為であるため、信頼できるクリニック・医師のもとで受けることが前提となる。自己判断での実施はできない。</li>
+          <li>ブラジルでは女性型脱毛症に対する有効性を示すエビデンスが報告されているにもかかわらず、同国の連邦医学評議会がPRP療法の使用に拒否権を発動しているとされ、国によって規制の姿勢が分かれている点に留意。</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2 class="sec-title"><span class="no">03</span>動画でくわしく</h2>
+        <a class="video" href="https://youtu.be/jAJ20Zn5IYA">
+          <span class="thumb"><span class="play" aria-hidden="true"></span></span>
+          <span class="meta">
+            <span class="k">髪が生える研究論文</span>
+            <span class="t">PRP療法とは？血小板を使った育毛治療を解説</span>
+            <span class="ts">▶ 00:00 から該当</span>
+          </span>
+        </a>
+      </section>
+
+      <section>
+        <div class="share-card">
+          <div class="sc-eye">EVIDENCE VERDICT</div>
+          <div class="sc-row">
+            <div class="sc-badge">○</div>
+            <div class="sc-name">PRP療法（多血小板血漿療法）</div>
+          </div>
+          <div class="sc-one">自分の血液から抽出した血小板を頭皮に注入する治療法。臨床試験の多くで効果が報告されているが、作り方や回数が統一されておらず、費用も高い。</div>
+          <div class="share-btns">
+            <a class="btn btn-x" id="shareX" href="#" target="_blank" rel="noopener">Xでシェア</a>
+            <button class="btn btn-copy" id="copyBtn" type="button">結果をコピー</button>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <footer><div class="wrap">
+    <div class="foot-links">
+      <a href="https://haemori-lab.github.io/">はえもり研究室</a>
+      <a href="about.html">このサイトの作り方</a>
+      <a href="https://mobile.twitter.com/oppp7iq">X（旧Twitter）</a>
+      <a href="https://amzn.asia/d/03b6PEBt">Kindle『髪が生える科学』</a>
+    </div>
+    <p class="disclaimer"><b>本サイトについて：</b>掲載内容は研究論文をもとにした情報提供であり、診断・治療・特定商品の推奨ではありません。判定は現時点のエビデンスの強さを表すもので、効果を保証するものではありません。治療の判断は医師にご相談ください。</p>
+  </div></footer>
+
+<script>
+  (function(){
+    var active = 3;
+    var segs = document.querySelectorAll('.seg');
+    var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    function light(){segs.forEach(function(s,i){if(i<=active){if(reduce){s.classList.add('on');}else{setTimeout(function(){s.classList.add('on');},i*140);}}});}
+    if(reduce){light();}else{setTimeout(light,250);}
+  })();
+  var shareText = "【PRP療法（多血小板血漿療法）】育毛エビデンス判定：○有望\n自分の血液から抽出した血小板を頭皮に注入する治療法。臨床試験の多くで効果が報告されているが、作り方や回数が統一されておらず、費用も高い。\n#髪が生える研究論文 #はえもり研究室";
+  var pageUrl = window.location.href;
+  document.getElementById('shareX').addEventListener('click',function(e){e.preventDefault();window.open("https://twitter.com/intent/tweet?text="+encodeURIComponent(shareText)+"&url="+encodeURIComponent(pageUrl),'_blank','noopener');});
+  document.getElementById('copyBtn').addEventListener('click',function(){var self=this;navigator.clipboard.writeText(shareText+"\n"+pageUrl).then(function(){var old=self.textContent;self.textContent="コピーしました";setTimeout(function(){self.textContent=old;},1600);}).catch(function(){self.textContent="コピーできませんでした";});});
+</script>
+</body>
+</html>

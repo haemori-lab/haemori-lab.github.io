@@ -1,0 +1,33 @@
+{
+  "name": "育毛エビデンス診断 - はえもり研究室",
+  "short_name": "育毛エビデンス診断",
+  "description": "使っている・検討している育毛成分をチェックするだけで、研究論文の強さに基づく5段階評価が一目でわかる自己診断ツール。",
+  "start_url": "./app.html",
+  "scope": "./",
+  "id": "./app.html",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f4f6fa",
+  "theme_color": "#101f38",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>フィナステリドは効く？論文でエビデンスを検証 | はえもり研究室</title>
+<meta name="description" content="フィナステリドのAGA（男性型脱毛症）への効果を研究論文ベースで判定。エビデンスの強さと注意点をまとめました。">
+<meta property="og:title" content="フィナステリドは効く？論文でエビデンスを検証">
+<meta property="og:description" content="フィナステリドのAGA（男性型脱毛症）への効果を研究論文ベースで判定。エビデンスの強さと注意点をまとめました。">
+<meta property="og:type" content="article">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;600;700;800&family=Zen+Kaku+Gothic+New:wght@400;500;700&family=Roboto+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#101f38;--ink-soft:#3a4b66;--paper:#f4f6fa;--card:#fff;--line:#dde3ee;--muted:#6b7890;
+    --s-x:#c0392b;--s-warn:#e08a2b;--s-tri:#c9a227;--s-o:#4ca36b;--s-oo:#1e7a46;
+    --verdict:#1e7a46;
+    --serif:"Shippori Mincho",serif;--sans:"Zen Kaku Gothic New",sans-serif;--mono:"Roboto Mono",monospace;
+  }
+  *{box-sizing:border-box;}
+  html{-webkit-text-size-adjust:100%;}
+  body{margin:0;font-family:var(--sans);color:var(--ink);background:var(--paper);line-height:1.85;font-size:16px;-webkit-font-smoothing:antialiased;}
+  .wrap{max-width:720px;margin:0 auto;padding:0 20px;}
+  .topbar{background:var(--ink);color:#fff;}
+  .topbar .wrap{display:flex;align-items:center;justify-content:space-between;height:52px;}
+  .brand{font-family:var(--serif);font-weight:700;font-size:16px;letter-spacing:.04em;color:#fff;text-decoration:none;}
+  .brand small{font-family:var(--mono);font-weight:400;font-size:10px;letter-spacing:.18em;display:block;color:#9fb0cc;margin-top:1px;}
+  .topbar nav a{color:#c7d2e6;text-decoration:none;font-size:13px;margin-left:16px;}
+  .topbar nav a:hover{color:#fff;}
+  .hero{position:relative;background:var(--ink);color:#fff;padding:34px 0 40px;overflow:hidden;}
+  .hero::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px);background-size:26px 26px;-webkit-mask-image:linear-gradient(180deg,#000,transparent 85%);mask-image:linear-gradient(180deg,#000,transparent 85%);pointer-events:none;}
+  .hero .wrap{position:relative;}
+  .eyebrow{font-family:var(--mono);font-size:11px;letter-spacing:.22em;color:#8fa3c4;text-transform:uppercase;margin:0 0 14px;}
+  .subject{font-family:var(--serif);font-weight:800;font-size:clamp(38px,9vw,64px);line-height:1.05;margin:0;letter-spacing:.01em;}
+  .subject .latin{display:block;font-family:var(--mono);font-weight:400;font-size:13px;letter-spacing:.14em;color:#9fb0cc;margin-top:10px;}
+  .oneline{font-family:var(--serif);font-size:clamp(16px,4.4vw,19px);color:#e6ecf6;margin:20px 0 0;font-weight:500;border-left:3px solid var(--verdict);padding-left:14px;}
+  .verdict{margin:-26px auto 0;background:var(--card);border:1px solid var(--line);border-radius:14px;box-shadow:0 18px 40px -24px rgba(16,31,56,.45);padding:26px 22px 24px;position:relative;z-index:2;}
+  .verdict-head{display:flex;align-items:center;gap:16px;margin-bottom:22px;}
+  .badge{flex:none;width:74px;height:74px;border-radius:50%;display:grid;place-items:center;font-family:var(--serif);font-weight:800;font-size:40px;color:#fff;background:var(--verdict);box-shadow:0 8px 20px -8px var(--verdict);}
+  .verdict-label .tag{font-family:var(--mono);font-size:11px;letter-spacing:.16em;color:var(--muted);text-transform:uppercase;}
+  .verdict-label .word{font-family:var(--serif);font-weight:700;font-size:23px;line-height:1.3;margin-top:2px;}
+  .meter{display:flex;gap:6px;}
+  .seg{flex:1;text-align:center;padding:9px 2px 8px;border-radius:8px;background:#eef1f7;color:#aab3c6;font-family:var(--serif);font-weight:700;font-size:20px;position:relative;transform:scaleY(.9);opacity:.55;transition:transform .5s ease,opacity .5s ease;}
+  .seg .cap{display:block;font-family:var(--mono);font-weight:500;font-size:9px;letter-spacing:.08em;margin-top:3px;color:inherit;}
+  .seg.on{color:#fff;transform:scaleY(1);opacity:1;}
+  .seg.s-x.on{background:var(--s-x);}
+  .seg.s-warn.on{background:var(--s-warn);}
+  .seg.s-tri.on{background:var(--s-tri);}
+  .seg.s-o.on{background:var(--s-o);}
+  .seg.s-oo.on{background:var(--s-oo);}
+  .seg.active{outline:2px solid var(--ink);outline-offset:2px;}
+  main{padding:40px 0 10px;}
+  section{margin-bottom:38px;}
+  .sec-title{font-family:var(--serif);font-weight:700;font-size:21px;margin:0 0 16px;display:flex;align-items:baseline;gap:10px;}
+  .sec-title .no{font-family:var(--mono);font-size:12px;color:var(--verdict);letter-spacing:.1em;font-weight:500;}
+  .evidence-list{list-style:none;margin:0;padding:0;}
+  .evidence-list li{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin-bottom:12px;}
+  .evidence-list p{margin:0;}
+  .cite{display:inline-block;margin-top:8px;font-family:var(--mono);font-size:12px;color:var(--ink-soft);background:#eef1f7;border-radius:6px;padding:3px 9px;}
+  .cite.todo{background:#fff3d6;color:#8a6410;border:1px dashed #d9b24a;}
+  .bchip{display:inline-block;font-size:11.5px;font-weight:700;border-radius:999px;padding:1px 10px;margin-bottom:6px;}
+  .b-src .bchip{background:#e3f1e8;color:#1e6b3d;}
+  .b-gen .bchip{background:#e6edf8;color:#2c4f86;}
+  .b-unv .bchip{background:#eceef2;color:#6b7890;}
+  .evidence-list li.b-unv{background:#f7f8fa;color:#4a5670;}
+  .basis-sum{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:0 0 14px;font-size:12.5px;}
+  .basis-sum .bs-t{font-weight:700;width:100%;font-size:13px;}
+  .basis-sum .bs{border-radius:999px;padding:2px 10px;font-weight:500;}
+  .basis-sum .bs.b-src{background:#e3f1e8;color:#1e6b3d;}
+  .basis-sum .bs.b-gen{background:#e6edf8;color:#2c4f86;}
+  .basis-sum .bs.b-unv{background:#eceef2;color:#6b7890;}
+  .basis-sum .bs-ck{color:var(--muted);font-family:var(--mono);font-size:11.5px;}
+  .basis-sum .bs-help{color:var(--muted);font-size:11.5px;margin-left:auto;}
+  details.unverified{margin-top:6px;border:1px dashed #c6cddb;border-radius:12px;padding:10px 14px;background:#fbfbfd;}
+  details.unverified summary{cursor:pointer;font-weight:700;font-size:14px;color:#4a5670;}
+  .unv-note{font-size:12.5px;color:var(--muted);margin:8px 0 10px;}
+  .v-note{margin:16px 0 0;font-size:13px;color:#8a6410;background:#fff3d6;border-radius:8px;padding:8px 12px;}
+  .caveats{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:6px 20px;list-style:none;margin:0;}
+  .caveats li{padding:12px 0;border-bottom:1px solid var(--line);}
+  .caveats li:last-child{border-bottom:none;}
+  .video{display:flex;gap:16px;align-items:center;text-decoration:none;color:inherit;background:var(--ink);border-radius:14px;padding:16px 18px;transition:transform .2s ease;}
+  .video:hover{transform:translateY(-2px);}
+  .video .thumb{flex:none;width:96px;height:64px;border-radius:8px;background:linear-gradient(135deg,#1d3355,#0c1830);display:grid;place-items:center;}
+  .play{width:34px;height:34px;border-radius:50%;background:#fff;display:grid;place-items:center;}
+  .play::after{content:"";border-left:11px solid var(--ink);border-top:7px solid transparent;border-bottom:7px solid transparent;margin-left:3px;}
+  .video .meta .k{font-family:var(--mono);font-size:10px;letter-spacing:.18em;color:#8fa3c4;}
+  .video .meta .t{color:#fff;font-weight:500;margin:3px 0 5px;line-height:1.4;}
+  .video .meta .ts{font-family:var(--mono);font-size:12px;color:#101f38;background:var(--verdict);border-radius:5px;padding:1px 7px;}
+  .share-card{background:var(--ink);color:#fff;border-radius:16px;padding:26px 24px;position:relative;overflow:hidden;}
+  .share-card::after{content:"はえもり研究室";position:absolute;right:-6px;bottom:-8px;font-family:var(--serif);font-weight:800;font-size:60px;color:rgba(255,255,255,.05);white-space:nowrap;pointer-events:none;}
+  .share-card .sc-eye{font-family:var(--mono);font-size:10px;letter-spacing:.2em;color:#8fa3c4;}
+  .share-card .sc-row{display:flex;align-items:center;gap:14px;margin:12px 0 8px;position:relative;}
+  .share-card .sc-badge{width:52px;height:52px;border-radius:50%;flex:none;display:grid;place-items:center;font-family:var(--serif);font-weight:800;font-size:28px;color:#fff;background:var(--verdict);}
+  .share-card .sc-name{font-family:var(--serif);font-weight:700;font-size:26px;}
+  .share-card .sc-one{color:#c7d2e6;font-size:14px;position:relative;}
+  .share-btns{display:flex;gap:10px;margin-top:16px;}
+  .btn{flex:1;text-align:center;text-decoration:none;font-weight:700;font-size:14px;border-radius:10px;padding:12px;cursor:pointer;border:none;font-family:var(--sans);}
+  .btn-x{background:#fff;color:var(--ink);}
+  .btn-copy{background:transparent;color:#fff;border:1px solid #44567a;}
+  .btn:focus-visible{outline:3px solid var(--verdict);outline-offset:2px;}
+  footer{background:var(--ink);color:#c7d2e6;margin-top:44px;padding:30px 0 40px;}
+  .foot-links{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:18px;}
+  .foot-links a{flex:1 1 auto;text-align:center;min-width:140px;text-decoration:none;color:#fff;font-weight:500;font-size:14px;border:1px solid #33456a;border-radius:10px;padding:12px;}
+  .foot-links a:hover{background:#18294a;}
+  .disclaimer{font-size:11.5px;color:#7f8eab;line-height:1.7;}
+  .disclaimer b{color:#9fb0cc;font-weight:500;}
+  a:focus-visible{outline:3px solid var(--verdict);outline-offset:2px;border-radius:4px;}
+  @media (prefers-reduced-motion:reduce){.seg{transition:none;}.video{transition:none;}}
+  @media(max-width:480px){.seg{font-size:17px;}.badge{width:64px;height:64px;font-size:34px;}}
+</style>
+<script src="analytics.js" defer></script>
+</head>
+<body>
+  <div class="topbar"><div class="wrap">
+    <a class="brand" href="index.html">はえもり研究室<small>EVIDENCE CHECKER</small></a>
+    <nav><a href="index.html">成分一覧</a><a href="about.html">作り方</a></nav>
+  </div></div>
+
+  <header class="hero"><div class="wrap">
+    <p class="eyebrow">育毛エビデンス判定</p>
+    <h1 class="subject">フィナステリド<span class="latin">FINASTERIDE</span></h1>
+    <p class="oneline">多数の大規模試験で効果が裏付けられた、AGA治療の標準薬。</p>
+  </div></header>
+
+  <div class="wrap">
+    <div class="verdict" aria-label="エビデンス判定">
+      <div class="verdict-head">
+        <div class="badge">◎</div>
+        <div class="verdict-label">
+          <div class="tag">Evidence Level</div>
+          <div class="word">確立 ─ 質の高い証拠で裏付け</div>
+        </div>
+      </div>
+      <div class="meter" role="img" aria-label="5段階中5段階目「確立」">
+        <div class="seg s-x" data-i="0">✕<span class="cap">俗説</span></div>
+        <div class="seg s-warn" data-i="1">⚠<span class="cap">注意</span></div>
+        <div class="seg s-tri" data-i="2">△<span class="cap">予備的</span></div>
+        <div class="seg s-o" data-i="3">○<span class="cap">有望</span></div>
+        <div class="seg s-oo active" data-i="4">◎<span class="cap">確立</span></div>
+      </div>
+      
+    </div>
+
+    <main>
+      <section>
+        <h2 class="sec-title"><span class="no">01</span>何が分かっているか</h2>
+        <div class="basis-sum"><span class="bs-t">このページの根拠</span><span class="bs b-src">📄 出典を確認 29件</span><span class="bs b-gen">📘 一般的な説明 0件</span><span class="bs b-unv">🎥 論文未確認 11件</span><span class="bs-ck">最終確認 2026年12月</span> <a class="bs-help" href="about.html">ラベルの意味</a></div>
+        <ul class="evidence-list">
+          <li class="b-src"><span class="bchip">📄 出典を確認</span><p><b>5α還元酵素II型を阻害しDHTを大幅に減らす</b>。多数の大規模ランダム化比較試験で、抜け毛の抑制と毛量の改善が示されている。</p><span class="cite">出典：Kaufman KD et al. 1998 / J Am Acad Dermatol（PMID 9777765）</span></li>
+          <li class="b-src"><span class="bchip">📄 出典を確認</span><p>長期（5〜10年）でも効果が持続することが報告されている（日本人801人の5年追跡、イタリアの10年追跡など）。若いうちに、進行が軽いうちに始めた人ほど効果が高い傾向があるとされる。</p><span class="cite">出典：Yoshitake T et al. 2015 / J Dermatol（PMID 25903108）；Rossi A et al. 2011 / Dermatol Ther</span></li>
+          <li class="b-src"><span class="bchip">📄 出典を確認</span><p><b>0.2mg/日でも血中・頭皮のDHTはほぼ最大限まで下がり</b>、発毛効果も確認されている。一方、用量を比べた試験では1mgと5mgが同程度で0.2mgをやや上回り、メーカーは1mgを最適用量としている。</p><span class="cite">出典：Drake L et al. 1999 / J Am Acad Dermatol（PMID 10495374）；Roberts JL et al. 1999 / J Am Acad Dermatol（PMID 10495375）</span></li>
+          <li class="b-src"><span class="bchip">📄 出典を確認</span><p>肝臓で主に<b>CYP3A4という酵素で代謝される</b>。グレープフルーツなどに含まれるフラノクマリンはCYP3A4の働きを弱めることが知られており、理屈の上では血中濃度が上がる可能性がある。ただし、フィナステリドとの組み合わせを直接調べた臨床研究は見つかっていない。</p><span class="cite">出典：Huskey SW et al. 1995 / Drug Metab Dispos（PMID 8654202）</span></li>
+          <li class="b-src"><span class="bchip">📄 出典を確認</span><p>ラットの研究では、フィナステリドの投与とその中止のあとに、うつ様行動・海馬の神経新生の低下・神経炎症に加えて<b>腸内細菌の構成の変化</b>が続いたと報告されており、腸と脳のつながりを介した影響が議論されている。ただし動物実験であり、ヒトで同じことが起きるかは確定していない。</p><span class="cite">出典：Diviccaro S et al. 2019 / Psychoneuroendocrinology</span></li>
+          <li class="b-src"><span class="bchip">📄 出典を確認</span><p>前立腺肥大症治療薬として5mgを用いた研究では、悪性度の高い前立腺がんの増加が報告されている。ただしAGA治療で用いられる1mg・0.2mgとは<b>用量が異なり、単純に同一視はできない</b>とされる。</p><span class="cite">出典：Thompson IM et al. 2003 / N Engl J Med（PMID 12824459）</span></li>
+          <li class="b-src"><span class="bchip">📄 出典を確認</span><p>フィナステリドは前立腺肥大症治療薬（5mg、商品名プロスカー）として先に使われ、1997年にAGA治療薬（1mg）として承認された。55歳以上の男性約1万9千人に5mgまたはプラセボを7年間投与した前立腺がん予防試験（PCPT）では、<b>前立腺がん全体は24.8%減った一方、悪性度の高いがん（グリソンスコア7〜10）は6.4%対5.1%とフィナステリド群で多かった</b>。この増加には、前立腺が小さくなってがんが見つかりやすくなった影響も一部あるとされる。</p><span class="cite">出典：Thompson IM et al. 2003 / N Engl J Med（PMID 12824459）</span></li>
+          <li class="b-src"><span class="bchip">📄 出典を確認</span><p>用量とDHTの関係を調べた試験（42日間）では、血中DHTの低下率は<b>0.2mgで68.6%、1mgで71.4%、5mgで72.2%</b>と、0.2mg以上では用量を増やしても差がごくわずかだった（0.05mgでは49.5%）。動画ではこれを踏まえ、1mg錠を割って少量を1日2回に分けて飲む方法を個人的に紹介しているが、分割服用の効果を確かめた研究ではない点に注意。</p><span class="cite">出典：Drake L et al. 1999 / J Am Acad Dermatol（PMID 10495374）</span></li>
+          <li class="b-src"><span class="bchip">📄 出典を確認</span><p>日本人男性のAGAでは、アンドロゲン受容体遺伝子の<b>CAGリピートが短い人ほどフィナステリドがよく効いた</b>という報告がある（同じグループが女性で調べた研究では、はっきりした関連は見られなかった）。</p><span class="cite">出典：日本の研究グループ 2011 / J Dermatol（PMID 21352305、先行研究として言及）</span></li>
+          <li class="b-src"><span class="bchip">📄 出典を確認</span><p>2019年のアメリカの研究では、ラットにフィナステリドを投与したところ、<b>探索行動・報酬への反応（甘味の好み）・社会性・衝動性やリスクを取る行動・ストレスへの対処行動が低下した</b>と報告されている。動物に高用量を与えた実験であり、ヒトの通常用量にそのまま当てはまるものではない。</p><span class="cite">出典：Godar SC et al. 2019 / Biomolecules（PMID 31752360）</span></li>
+          <li class="b-src"><span class="bchip">📄 出典を確認</span><p>2024年の研究では、普通食のラットと高脂肪食で肥満にしたラットにフィナステリドを長期投与したところ、<b>痩せたラットではうつ様行動や代謝の乱れが出た</b>一方、肥満ラットではうつ様行動が和らいだと報告されている。体の状態によって影響が逆になりうることを示した動物実験とされる。</p><span class="cite">出典：Behav Brain Res 2024;472:115155（PMID 39032869）</span></li>
+          <li class="b-src"><span class="bchip">📄 出典を確認</span><p>2015年のスウェーデンの全国調査（5α還元酵素阻害薬を使う男性と使わない男性を比較）では、服用中の人の骨折リスクは<b>全骨折でわずかに低く（ハザード比0.94）、股関節骨折では差がなかった</b>。一方、<b>服用をやめた人では股関節骨折のリスクがやや高かった（ハザード比1.10）</b>と報告されている。骨密度そのものは測定されていない。</p><span class="cite">出典：Robinson D et al. 2015 / PLoS One</span></li>
+          <li class="b-src"><span class="bchip">📄 出典を確認</span><p>外用スプレーの第3相試験（男性458人をスプレー・服用薬・プラセボに無作為に分け24週間）では、スプレーはプラセボより有意に毛髪数を増やし、<b>効果は服用薬と数値上ほぼ同程度</b>だった。スプレー使用者の<b>血中フィナステリド濃度の最大値は服用薬の100分の1以下</b>で、血中DHTの低下率も服用薬より小さかった（34.5%対55.6%）。</p><span class="cite">出典：Piraccini BM et al. 2022 / J Eur Acad Dermatol Venereol（PMID 34634163）</span></li>
+          <li class="b-src"><span class="bchip">📄 出典を確認</span><p>ラットの妊娠中にフィナステリドを投与した研究では、オスの子どもに<b>尿道下裂（尿道口が陰茎の先端より根元側にできる奇形）、肛門と性器の距離の短縮、乳頭の残存、停留精巣</b>などが用量に応じて起きたと報告されている。妊娠中の女性が服用・接触してはいけない根拠の一つとされる。</p><span class="cite">出典：Bowman CJ et al. 2003 / Toxicol Sci（PMID 12773767）；Teratology 1990（PMID 2168096）</span></li>
+          <li class="b-src"><span class="bchip">📄 出典を確認</span><p>イタリアで行われた10年間・118人の追跡研究（対照群なし）では、10年間追えた人のうち<b>約86%で効果が見られ、悪化は約14%</b>だった。副作用を訴えたのは6%で、1年目に変化がなかった人でも後から改善した例が多かったとされる。</p><span class="cite">出典：Rossi A et al. 2011 / Dermatol Ther</span></li>
+          <li class="b-src"><span class="bchip">📄 出典を確認</span><p>フィナステリドの副作用への懸念は2010年代に広がった。2015年のメタ分析では、AGAに対するフィナステリドの臨床試験報告34件のうち、<b>副作用の報告が十分と評価されたものは1件もなく</b>、76%は安全性の評価期間が1年以内、半数以上がメーカーの資金提供を受けていたと指摘されている。</p><span class="cite">出典：Belknap SM et al. 2015 / JAMA Dermatol（PMID 25830296）</span></li>
+          <li class="b-src"><span class="bchip">📄 出典を確認</span><p>イタリア・アメリカの共同研究では、アルファブロッカーと併用したフィナステリドの服用は膀胱がんの発症リスクに影響を与えなかったとする結果が報告されている。また、食道がん・胃がんの手術後の生存率とフィナステリド服用の関連を調べたスウェーデンの研究でも、有意な関連は確認されなかったとされる。研究のきっかけとなった相関自体は観察されていたが、いずれも因果関係の証明には至っていない。</p><span class="cite">出典：Del Giudice F et al. 2023 / World J Urol；Rabbani S et al. 2023 / Acta Oncol</span></li>
+          <li class="b-src"><span class="bchip">📄 出典を確認</span><p>7万人以上の男性を調べた2017年のゲノム研究では、AGAに関わる遺伝子領域が<b>71か所（うち30か所は新発見）</b>見つかり、これらでリスクの約38%を説明できるとされた。その後の研究で関連領域はさらに増えている。</p><span class="cite">出典：Pirastu N et al. 2017 / Nat Commun（PMID 29146897）</span></li>
+          <li class="b-src"><span class="bchip">📄 出典を確認</span><p>前立腺肥大症の男性3,040人に5mgまたはプラセボを4年間投与した試験（PLESS）では、1年目に性的な副作用が出た人は<b>15%（プラセボ7%）</b>だったが、2〜4年目に新たに出た人は<b>両群とも7%</b>で差がなかった。この結果は「飲み続ければ副作用は気にならなくなる」という根拠として広まったが、不都合が起きても服用を続けてしまう危うさを指摘する見方もある。</p><span class="cite">出典：Wessells H et al. 2003 / Urology（PMID 12639651）</span></li>
+          <li class="b-src"><span class="bchip">📄 出典を確認</span><p>2017年のアメリカの研究（約1万2千人の電子カルテ）では、服用をやめた後も90日以上続く勃起不全が<b>1.4%</b>に見られ、<b>服用期間が長いほどリスクが高かった</b>。若い男性では、フィナステリドを205日を超えて飲んだ人のリスクが約4.9倍だったとされる。</p><span class="cite">出典：Kiguradze T et al. 2017 / PeerJ（e3020）</span></li>
+          <li class="b-src"><span class="bchip">📄 出典を確認</span><p>2020年のアメリカの研究では、服用中止後も副作用が続く男性25人の陰茎をドップラー超音波で調べたところ、<b>68%に何らかの血流異常</b>が見られ、<b>動脈不全が32%、静脈漏出が16%</b>だったと報告されている。症状を訴える人だけを調べた研究である点に注意。</p><span class="cite">出典：Baylor医科大学の研究 2020 / Transl Androl Urol（PMID 32676403）</span></li>
+          <li class="b-src"><span class="bchip">📄 出典を確認</span><p>カナダの裁判記録を調べた2023年の研究では、2013〜2019年の5α還元酵素阻害薬に関する文書67件のうち条件に合う訴訟は<b>3件</b>で、いずれも服用中止後も続く勃起不全を訴えたもの。調査時点で判決は出ていないとされる。</p><span class="cite">出典：Can J Urol 2023（PMID 37344466）</span></li>
+          <li class="b-src"><span class="bchip">📄 出典を確認</span><p>不妊外来を受診した男性のうちフィナステリドを飲んでいた27人を調べた2013年の研究では、服用をやめると<b>精子数が平均で約11.6倍に増えた</b>一方、精子の運動率や形には変化がなかったと報告されている。</p><span class="cite">出典：Samplaski MK et al. 2013 / Fertil Steril</span></li>
+          <li class="b-src"><span class="bchip">📄 出典を確認</span><p>2021年の研究では、ポストフィナステリド症候群の症状を訴える男性26人と対照26人の<b>陰茎の皮膚</b>の遺伝子発現を比べたところ、患者側で<b>1,446個の遺伝子が多く、2,318個の遺伝子が少なく</b>発現していた。ただし遺伝子発現の違いだけでは因果関係は示せないと著者自身も述べている。</p><span class="cite">出典：Howell S et al. 2021 / J Sex Med</span></li>
+          <li class="b-src"><span class="bchip">📄 出典を確認</span><p>1998年に発表された主要な試験（男性1,553人をフィナステリド1mgとプラセボに分けて1年間、その後1,215人が2年目へ）では、フィナステリド群は毛髪数が増え、プラセボ群は薄毛が進んだ。性機能に関する副作用は<b>フィナステリド群4.2%、プラセボ群2.2%</b>で、これを理由に中止したのは1.4%と1.0%だった。</p><span class="cite">出典：Kaufman KD et al. 1998 / J Am Acad Dermatol（PMID 9777765）</span></li>
+          <li class="b-src"><span class="bchip">📄 出典を確認</span><p>日本人男性414人を0.2mg・1mg・プラセボに分けた48週間の試験では、写真評価で改善した人は<b>0.2mg群54%、1mg群58%、プラセボ6%</b>だった。すべての指標で1mgが数値上わずかに上回ったが、差は小さい。</p><span class="cite">出典：Kawashima M et al. 2004 / Eur J Dermatol（PMID 15319158）</span></li>
+          <li class="b-src"><span class="bchip">📄 出典を確認</span><p>閉経前の女性37人が2.5mgを経口避妊薬と併用して1年間飲んだ研究では<b>62%</b>で改善が見られた。別の研究では女性87人が5mgを1年間飲み、<b>81.4%</b>で改善したとされる。いずれも対照群のない研究で、避妊を徹底した医師の管理下で行われたもの。女性への通常処方を意味するものではない（「女性は服用してはいけない」という原則も参照）。</p><span class="cite">出典：Iorizzo M et al. 2006 / Arch Dermatol（PMID 16549704）；Iamsumang W et al. 2020（総説、PMID 32184564）</span></li>
+          <li class="b-src"><span class="bchip">📄 出典を確認</span><p>ポストフィナステリド症候群とSSRI中止後の性機能障害（PSSD）を比べた総説では、<b>脳内の神経ステロイド、セロトニンなどの神経伝達物質、腸内細菌</b>の関わりが共通点として挙げられている。ラットではフィナステリド中止後に大腸の炎症やセロトニン・ドーパミンの変化が続き、アロプレグナノロンの投与で一部が改善したと報告されている。</p><span class="cite">出典：Giatti S et al. 2023 / Front Neuroendocrinol；Diviccaro S et al. 2022 / Biomolecules</span></li>
+          <li class="b-src"><span class="bchip">📄 出典を確認</span><p>外用（スプレー）タイプでも血中DHTが下がらないわけではなく、第3相試験では<b>約35%低下</b>した（服用薬は約56%）。「全身のDHTを1%未満しか下げない」という紹介は、この試験結果とは一致しない。</p><span class="cite">出典：Piraccini BM et al. 2022 / J Eur Acad Dermatol Venereol（PMID 34634163）</span></li>
+        </ul>
+        <details class="unverified"><summary>参考情報（論文未確認）11件を見る</summary><p class="unv-note">動画では紹介しましたが、もとになった論文をまだ確認できていない情報です。判定の材料にはしていません。</p><ul class="evidence-list"><li class="b-unv"><span class="bchip">🎥 論文未確認</span><p>服用を中断しても、<b>元々服用していなかった人より薄毛が悪化するという根拠はない</b>とされる。3ヶ月以内の再開なら効果は戻りやすいが、6ヶ月以上の中断は毛包が縮小しきってしまい再開しても回復しない可能性がある、1年以上の中断ではそのリスクがさらに高まるとされる。</p></li><li class="b-unv"><span class="bchip">🎥 論文未確認</span><p>フィナステリドはDHTを減らす分、テストステロンが相対的に増え、その一部がアロマターゼという酵素によって<b>エストラジオール（女性ホルモン）に変換される量も増える</b>とされる。これにより骨密度の上昇・血管がしなやかになる・精神の安定といったメリットが期待される一方、女性化乳房・むくみ・脂肪増加・稀に乳癌リスクといったデメリットも報告されている。</p></li><li class="b-unv"><span class="bchip">🎥 論文未確認</span><p>DHTがさらに代謝されてできる<b>3α-アンドロスタンジオール</b>という神経ステロイドには、DHT自体の作用を弱める・GABAの働きを助けて精神を安定させる・性欲を維持するといった働きがあるとされる。DHTを大幅に減らしすぎるとこの物質も減ってしまうため、薄毛治療における性欲低下・気分の落ち込みの一因になっている可能性が示唆されている。</p></li><li class="b-unv"><span class="bchip">🎥 論文未確認</span><p>5α還元酵素2型は皮脂腺にも分布しており、フィナステリドの服用がニキビの改善につながる可能性があるとする研究がある。</p></li><li class="b-unv"><span class="bchip">🎥 論文未確認</span><p>外用（塗り・スプレー）タイプのフィナステリドはヨーロッパで比較的普及しているとされる。研究の過程では服用薬と塗り薬を併用した場合により効果が高まったとする結果と、時間を空けた再試験では塗り薬単独でも効果が確認されたとする結果の両方が報告されており、その後の研究で局所投与でも一定の効果があることが結論づけられたとされる。局所投与では血中（全身）のDHT抑制率への影響が服用薬に比べて大幅に小さいとされ、副作用を抑えつつ一定の効果を得る選択肢として紹介されている。ただしアメリカ・アジア圏ではまだ普及していないとされる。</p></li><li class="b-unv"><span class="bchip">🎥 論文未確認</span><p>2023年6月に発表された男性不妊症に関する薬剤レビュー論文では、不妊に関係しうる薬剤の一つとしてフィナステリドが挙げられており、他の薬と異なり服用をやめても改善しない<b>不可逆性</b>の可能性がある点が指摘されているとされる。</p></li><li class="b-unv"><span class="bchip">🎥 論文未確認</span><p>遺伝子検査によるAGA発症の予測精度について、約<b>83%</b>という数値が紹介されている動画もある（既存の「約70%」とは別の動画での紹介）。</p></li><li class="b-unv"><span class="bchip">🎥 論文未確認</span><p>女性型脱毛症の患者の<b>7.2%</b>で高プロラクチン血症を併発しているという報告がある。男性ではプロラクチンの上昇により性欲減退・精子形状異常・不妊の原因になりうるとされる。</p></li><li class="b-unv"><span class="bchip">🎥 論文未確認</span><p>グレープフルーツ以外にもフラノクマリンを含む食材として、<b>ボンタン（文旦）・ビターオレンジ（マーマレードの原料）・ザクロ</b>が挙げられている。これらもCYP3A4の働きを弱め、フィナステリドの血中濃度に影響を与える可能性があるとされる。</p></li><li class="b-unv"><span class="bchip">🎥 論文未確認</span><p>ポーランドの研究機関による2024年の研究では、テストステロンの減少によってアンドロゲン受容体への結合をめぐる「占有率」の競合が生じるとする説や、CAGリピート数が<b>36回以上</b>になると疾患リスクが増加するとされ、世代を経るごとにリピート数が長くなっていく可能性が指摘されている。</p></li><li class="b-unv"><span class="bchip">🎥 論文未確認</span><p>エジプトの患者を対象にした研究では、<b>20mg</b>と<b>100mg</b>という高用量2群を比較したところ、いずれもDHT抑制率は<b>60〜70%</b>にとどまり、通常用量の1mg服用時とおおむね同水準だったと報告されている。1mgを超えて増量してもDHT抑制の面で追加のメリットは乏しいことを示す一例とされる。</p></li></ul></details>
+      </section>
+
+      <section>
+        <h2 class="sec-title"><span class="no">02</span>注意点と限界</h2>
+        <ul class="caveats">
+          <li>医師の処方が必要な医薬品。自己判断での個人輸入はリスクを伴う。</li>
+          <li>性機能への副作用が一定割合で報告される。気になる症状は必ず医師へ。</li>
+          <li>服用をやめると効果は徐々に失われる。まれに、中止後も症状の一部が続くと訴える例（いわゆるポストフィナステリド症候群）が報告されているが、個人差が大きく因果関係の解明は途上とされる。</li>
+          <li>服用を中断していた期間が長いほど回復は難しくなるとされるため、再開を検討する場合はできるだけ早めに、必ず医師に相談すること。</li>
+          <li>プロラクチン値への影響を調べた1990年代の研究では有意な上昇は見られなかったと結論づけられているが、対象が前立腺肥大症患者（52〜70歳・5mg服用）であり、AGA治療でのより若い世代・低用量には必ずしも当てはまらない可能性がある。</li>
+          <li>ポストフィナステリド症候群は腸内細菌の多様性低下や腸と脳のホルモンバランスの乱れが関与している可能性を示唆する研究があり、腸内環境を整える（発酵食品・バランスの良い食事）ことが症状緩和につながる可能性があるとされるが、確立された治療法はまだない。</li>
+          <li><b>女性は服用してはいけない</b>とされる。長期服用でエストラジオールが大幅に減少し骨粗鬆症・心血管疾患リスクの上昇のほか、DNA損傷（発がんリスク・老化促進・子への遺伝性疾患リスク）が示唆されているとする研究がある。家族による誤服用・経皮吸収にも注意が必要とされる。ただしスペインなど一部の国では、妊娠期間を避け避妊を徹底することを条件に女性への処方が行われている例もあるとされ、国・地域によってリスク許容の姿勢が異なる点には留意。</li>
+          <li>副作用を恐れて週1回など推奨量より極端に低い頻度で服用することは、ほぼ意味がなくなるためすすめられないとされる。用量を心配する場合は自己判断で減らすのではなく医師に相談すること。</li>
+          <li>長期服用の健康リスクとして、非アルコール性脂肪性肝疾患・インスリン抵抗性/2型糖尿病リスク・ドライアイ疾患のリスク上昇を指摘する研究があるとされる。ただし前立腺肥大症治療で用いられる5mg以上の高用量を毎日服用した場合のデータが中心で、AGA治療の1mg・0.2mgにそのまま当てはまるとは限らない。5mg以上の高用量服用では、悪性度の高い前立腺がん（グリソンスコア7以上）の発症リスクが上がるとする研究もあり、自己判断での増量は避けるべきとされる。</li>
+          <li>服用開始初期に抜け毛が増える「初期脱毛」を訴える人がいるが、フィナステリドはDHTを減らして脱毛を抑制する薬であり、抜け毛を増やす作用機序は確認されていないとされる。本来はミノキシジルに特有とされる現象が誤って結びつけられ、プラセボ的に「初期脱毛だ」と感じてしまっている可能性を指摘する見方もある。</li>
+          <li>個人の体験談として、フィナステリドを半年間服用しても目に見えた発毛効果は感じられず、あくまで<b>薄毛の進行を遅らせる</b>程度だったという報告がある。添付文書上も「AGAの進行を遅らせる」効果が中心とされ、劇的な発毛を過度に期待しない方がよいとされる。</li>
+          <li>フィナステリド・デュタステリドの服用でDHTが減った分、テストステロンがアロマターゼによってエストロゲンに変換される量が増える可能性がある。エストロゲンが脳の扁桃体で増えると不安・うつ症状につながりやすくなり、視床で増えると協調性が低下し自己中心的な行動が増えるとする研究が報告されている。服用中に苛立ちや協調性の低下を感じた場合、薬の影響である可能性を認識し一旦冷静になることが勧められているが、詳細な引用元は動画内の紹介にとどまる（[[dutasteride]]の項も参照）。</li>
+          <li>「薬を飲み続ければ安全」という初期の研究解釈自体が、体に不都合が起きていても服用を継続させてしまう危うさを含んでいたのではないかという懸念が指摘されている。2000年代〜2010年代前半の研究では副作用なしとする論文が多く見られたことが、フィナステリドがこれほど普及した一因ではないかとする見方もあるが、これは動画内での推測であり実証されたものではない。</li>
+          <li>製薬会社が処方時の診察室での録音を禁止していたとする個人の体験談や、フィナステリドが売れなくなることで不都合が生じる団体が存在するため情報が意図的に抑制されている可能性があるとする見方が動画内で語られているが、これらは根拠の乏しい個人の推測であり、事実として確認されたものではない点に留意が必要。</li>
+          <li>性欲減退の副作用について、上記の研究では本物のフィナステリド服用者とプラセボ服用者の間で有意な差が見られなかった（どちらも1%）。SNS等で影響力のある人が副作用を訴えると、それが拡散されることでプラセボ効果（ノセボ効果）がさらに強まる可能性が動画内で指摘されている。個人の体感を過度に一般化しないよう注意。</li>
+          <li>プロラクチン値への影響を否定した1990年代の研究について、動画によっては「長期」の研究と紹介されるが実際の観察期間は12ヶ月にとどまり、いずれも前立腺肥大症患者（52〜70歳・5mg服用）という限定的な条件下での結果である点に改めて留意が必要。</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2 class="sec-title"><span class="no">03</span>動画でくわしく</h2>
+        <a class="video" href="#">
+          <span class="thumb"><span class="play" aria-hidden="true"></span></span>
+          <span class="meta">
+            <span class="k">髪が生える研究論文</span>
+            <span class="t">フィナステリドの効果と副作用を論文で総まとめ</span>
+            <span class="ts">▶ 02:40 から該当</span>
+          </span>
+        </a>
+      </section>
+
+      <section>
+        <div class="share-card">
+          <div class="sc-eye">EVIDENCE VERDICT</div>
+          <div class="sc-row">
+            <div class="sc-badge">◎</div>
+            <div class="sc-name">フィナステリド</div>
+          </div>
+          <div class="sc-one">多数の大規模試験で効果が裏付けられた、AGA治療の標準薬。</div>
+          <div class="share-btns">
+            <a class="btn btn-x" id="shareX" href="#" target="_blank" rel="noopener">Xでシェア</a>
+            <button class="btn btn-copy" id="copyBtn" type="button">結果をコピー</button>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <footer><div class="wrap">
+    <div class="foot-links">
+      <a href="https://haemori-lab.github.io/">はえもり研究室</a>
+      <a href="about.html">このサイトの作り方</a>
+      <a href="https://mobile.twitter.com/oppp7iq">X（旧Twitter）</a>
+      <a href="https://amzn.asia/d/03b6PEBt">Kindle『髪が生える科学』</a>
+    </div>
+    <p class="disclaimer"><b>本サイトについて：</b>掲載内容は研究論文をもとにした情報提供であり、診断・治療・特定商品の推奨ではありません。判定は現時点のエビデンスの強さを表すもので、効果を保証するものではありません。治療の判断は医師にご相談ください。</p>
+  </div></footer>
+
+<script>
+  (function(){
+    var active = 4;
+    var segs = document.querySelectorAll('.seg');
+    var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    function light(){segs.forEach(function(s,i){if(i<=active){if(reduce){s.classList.add('on');}else{setTimeout(function(){s.classList.add('on');},i*140);}}});}
+    if(reduce){light();}else{setTimeout(light,250);}
+  })();
+  var shareText = "【フィナステリド】育毛エビデンス判定：◎確立\n多数の大規模試験で効果が裏付けられた、AGA治療の標準薬。\n#髪が生える研究論文 #はえもり研究室";
+  var pageUrl = window.location.href;
+  document.getElementById('shareX').addEventListener('click',function(e){e.preventDefault();window.open("https://twitter.com/intent/tweet?text="+encodeURIComponent(shareText)+"&url="+encodeURIComponent(pageUrl),'_blank','noopener');});
+  document.getElementById('copyBtn').addEventListener('click',function(){var self=this;navigator.clipboard.writeText(shareText+"\n"+pageUrl).then(function(){var old=self.textContent;self.textContent="コピーしました";setTimeout(function(){self.textContent=old;},1600);}).catch(function(){self.textContent="コピーできませんでした";});});
+</script>
+</body>
+</html>
