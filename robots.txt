@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://haemori-lab.github.io/sitemap.xml
