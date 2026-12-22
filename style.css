@@ -473,3 +473,7 @@ footer.site-footer a{color:#ffd93d;}
 .ad-box{max-width:720px;margin:32px auto 8px;padding:10px 16px 14px;border-top:1px solid #e5e5e5;}
 .ad-label{font-size:11px;color:#999;margin:0 0 6px;text-align:center;letter-spacing:.1em;}
 .ad-box:has(ins.adsbygoogle[data-ad-status="unfilled"]){display:none;}
+
+/* 記事の公開日・更新日・書き手 */
+.article-date{font-size:0.85rem;color:var(--muted);margin:-12px 0 24px;}
+.article-date a{color:inherit;text-decoration:underline;}
